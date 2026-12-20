@@ -48,6 +48,13 @@
         <jreleaser-maven-plugin.version>1.18.0</jreleaser-maven-plugin.version>
     </properties>
 
+    <repositories>
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
+    </repositories>
+
     <dependencies>
         <!-- https://mvnrepository.com/artifact/org.apache.avro/avro -->
         <dependency>
@@ -73,9 +80,9 @@
         </dependency>
 
         <dependency>
-            <groupId>org.entur</groupId>
+            <groupId>com.github.jonasgaiswinkler-oebb</groupId>
             <artifactId>siri-avro-model</artifactId>
-           <version>2.0.6-SNAPSHOT</version>
+            <version>f08eb2c789</version>
         </dependency>
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
