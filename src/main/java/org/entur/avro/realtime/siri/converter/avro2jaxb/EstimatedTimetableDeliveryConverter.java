@@ -5,8 +5,12 @@ import org.entur.avro.realtime.siri.model.EstimatedJourneyVersionFrameRecord;
 import org.entur.avro.realtime.siri.model.EstimatedTimetableDeliveryRecord;
 import org.entur.avro.realtime.siri.model.EstimatedVehicleJourneyRecord;
 import org.entur.avro.realtime.siri.model.FramedVehicleJourneyRefRecord;
+import org.entur.avro.realtime.siri.model.JourneyPartInfoRecord;
+import org.entur.avro.realtime.siri.model.JourneyRelationRecord;
 import org.entur.avro.realtime.siri.model.PassengerCapacityRecord;
 import org.entur.avro.realtime.siri.model.RecordedCallRecord;
+import org.entur.avro.realtime.siri.model.RelatedCallRecord;
+import org.entur.avro.realtime.siri.model.RelatedJourneyRecord;
 import org.entur.avro.realtime.siri.model.StopAssignmentRecord;
 import org.entur.avro.realtime.siri.model.VehicleOccupancyRecord;
 import uk.org.siri.siri21.ArrivalBoardingActivityEnumeration;
@@ -23,8 +27,12 @@ import uk.org.siri.siri21.EstimatedTimetableDeliveryStructure;
 import uk.org.siri.siri21.EstimatedVehicleJourney;
 import uk.org.siri.siri21.EstimatedVersionFrameStructure;
 import uk.org.siri.siri21.GroupOfLinesRefStructure;
+import uk.org.siri.siri21.JourneyPartInfoStructure;
 import uk.org.siri.siri21.JourneyPatternRef;
 import uk.org.siri.siri21.JourneyPlaceRefStructure;
+import uk.org.siri.siri21.JourneyRelationStructure;
+import uk.org.siri.siri21.JourneyRelationTypeEnumeration;
+import uk.org.siri.siri21.JourneyRelationsStructure;
 import uk.org.siri.siri21.LineRef;
 import uk.org.siri.siri21.NaturalLanguagePlaceNameStructure;
 import uk.org.siri.siri21.NaturalLanguageStringStructure;
@@ -33,11 +41,16 @@ import uk.org.siri.siri21.PassengerCapacityStructure;
 import uk.org.siri.siri21.ProductCategoryRefStructure;
 import uk.org.siri.siri21.QuayRefStructure;
 import uk.org.siri.siri21.RecordedCall;
+import uk.org.siri.siri21.RelatedCallStructure;
+import uk.org.siri.siri21.RelatedJourney;
+import uk.org.siri.siri21.RelatedJourneyPartStructure;
+import uk.org.siri.siri21.RequestorRef;
 import uk.org.siri.siri21.RouteRefStructure;
 import uk.org.siri.siri21.ServiceFeatureRef;
 import uk.org.siri.siri21.StopAssignmentStructure;
 import uk.org.siri.siri21.StopPointRefStructure;
 import uk.org.siri.siri21.TrainComponentRef;
+import uk.org.siri.siri21.TrainNumberRefStructure;
 import uk.org.siri.siri21.TrainRef;
 import uk.org.siri.siri21.VehicleFeatureRefStructure;
 import uk.org.siri.siri21.VehicleJourneyRef;
@@ -49,6 +62,7 @@ import java.math.BigInteger;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
+import java.util.function.Supplier;
 
 public class EstimatedTimetableDeliveryConverter extends Avro2JaxbEnumConverter {
     static List<EstimatedTimetableDeliveryStructure> convert(List<EstimatedTimetableDeliveryRecord> estimatedTimetableDeliveries) {
@@ -262,6 +276,30 @@ public class EstimatedTimetableDeliveryConverter extends Avro2JaxbEnumConverter 
         if (estimatedVehicleJourney.getIsCompleteStopSequence() != null) {
             mapped.setIsCompleteStopSequence(estimatedVehicleJourney.getIsCompleteStopSequence());
         }
+        if (estimatedVehicleJourney.getDelay() != null) {
+            mapped.setDelay(convertDuration(estimatedVehicleJourney.getDelay()));
+        }
+        if (!isNullOrEmpty(estimatedVehicleJourney.getTrainNumbers())) {
+            EstimatedVehicleJourney.TrainNumbers trainNumbers = new EstimatedVehicleJourney.TrainNumbers();
+            trainNumbers.getTrainNumberReves().addAll(
+                    setValues(TrainNumberRefStructure.class, estimatedVehicleJourney.getTrainNumbers())
+            );
+            mapped.setTrainNumbers(trainNumbers);
+        }
+        if (!isNullOrEmpty(estimatedVehicleJourney.getJourneyParts())) {
+            EstimatedVehicleJourney.JourneyParts journeyParts = new EstimatedVehicleJourney.JourneyParts();
+            journeyParts.getJourneyPartInfos().addAll(
+                    convertJourneyParts(estimatedVehicleJourney.getJourneyParts(), JourneyPartInfoStructure::new)
+            );
+            mapped.setJourneyParts(journeyParts);
+        }
+        if (!isNullOrEmpty(estimatedVehicleJourney.getJourneyRelations())) {
+            JourneyRelationsStructure journeyRelations = new JourneyRelationsStructure();
+            for (JourneyRelationRecord journeyRelation : estimatedVehicleJourney.getJourneyRelations()) {
+                journeyRelations.getJourneyRelations().add(convert(journeyRelation));
+            }
+            mapped.setJourneyRelations(journeyRelations);
+        }
         return mapped;
 
     }
@@ -381,6 +419,9 @@ public class EstimatedTimetableDeliveryConverter extends Avro2JaxbEnumConverter 
 
         if (!isNullOrEmpty(call.getRecordedDepartureCapacities())) {
             mapped.getRecordedDepartureCapacities().addAll(convertCapacities(call.getRecordedDepartureCapacities()));
+        }
+        if (!isNullOrEmpty(call.getCallNotes())) {
+            mapped.getCallNotes().addAll(setTranslatedValues(NaturalLanguageStringStructure.class, call.getCallNotes()));
         }
 
 
@@ -542,6 +583,16 @@ public class EstimatedTimetableDeliveryConverter extends Avro2JaxbEnumConverter 
                     convertCapacities(call.getExpectedDepartureCapacities())
             );
         }
+        if (!isNullOrEmpty(call.getCallNotes())) {
+            mapped.getCallNotes().addAll(setTranslatedValues(NaturalLanguageStringStructure.class, call.getCallNotes()));
+        }
+        // PredictionUnknown is an empty marker element in SIRI
+        if (Boolean.TRUE.equals(call.getArrivalPredictionUnknown())) {
+            mapped.setArrivalPredictionUnknown("");
+        }
+        if (Boolean.TRUE.equals(call.getDeparturePredictionUnknown())) {
+            mapped.setDeparturePredictionUnknown("");
+        }
 
         return mapped;
     }
@@ -565,6 +616,103 @@ public class EstimatedTimetableDeliveryConverter extends Avro2JaxbEnumConverter 
         stopAssignmentStructure.setExpectedQuayRef(
                 setValue(QuayRefStructure.class, stopAssignment.getExpectedQuayRef())
         );
+        stopAssignmentStructure.setActualQuayRef(
+                setValue(QuayRefStructure.class, stopAssignment.getActualQuayRef())
+        );
+        if (!isNullOrEmpty(stopAssignment.getAimedQuayNames())) {
+            stopAssignmentStructure.getAimedQuayNames().addAll(
+                    setTranslatedValues(NaturalLanguageStringStructure.class, stopAssignment.getAimedQuayNames())
+            );
+        }
+        if (!isNullOrEmpty(stopAssignment.getExpectedQuayNames())) {
+            stopAssignmentStructure.getExpectedQuayNames().addAll(
+                    setTranslatedValues(NaturalLanguageStringStructure.class, stopAssignment.getExpectedQuayNames())
+            );
+        }
+        if (!isNullOrEmpty(stopAssignment.getActualQuayNames())) {
+            stopAssignmentStructure.getActualQuayNames().addAll(
+                    setTranslatedValues(NaturalLanguageStringStructure.class, stopAssignment.getActualQuayNames())
+            );
+        }
         return stopAssignmentStructure;
+    }
+
+    private static <T extends JourneyPartInfoStructure> List<T> convertJourneyParts(List<JourneyPartInfoRecord> journeyParts,
+                                                                                   Supplier<T> factory) {
+        List<T> result = new ArrayList<>();
+        for (JourneyPartInfoRecord journeyPart : journeyParts) {
+            T mapped = factory.get();
+            if (journeyPart.getJourneyPartRef() != null) {
+                mapped.setJourneyPartRef(journeyPart.getJourneyPartRef().toString());
+            }
+            mapped.setTrainNumberRef(setValue(TrainNumberRefStructure.class, journeyPart.getTrainNumberRef()));
+            mapped.setOperatorRef(setValue(OperatorRefStructure.class, journeyPart.getOperatorRef()));
+            mapped.setCompoundTrainRef(setValue(CompoundTrainRef.class, journeyPart.getCompoundTrainRef()));
+            mapped.setFromStopPointRef(setValue(StopPointRefStructure.class, journeyPart.getFromStopPointRef()));
+            mapped.setToStopPointRef(setValue(StopPointRefStructure.class, journeyPart.getToStopPointRef()));
+            mapped.setStartTime(convertDate(journeyPart.getStartTime()));
+            mapped.setEndTime(convertDate(journeyPart.getEndTime()));
+            result.add(mapped);
+        }
+        return result;
+    }
+
+    private static RelatedJourney.JourneyParts convertRelatedJourneyParts(List<JourneyPartInfoRecord> journeyParts) {
+        if (isNullOrEmpty(journeyParts)) {
+            return null;
+        }
+        RelatedJourney.JourneyParts mapped = new RelatedJourney.JourneyParts();
+        mapped.getJourneyPartInfos().addAll(convertJourneyParts(journeyParts, RelatedJourneyPartStructure::new));
+        return mapped;
+    }
+
+    private static JourneyRelationStructure convert(JourneyRelationRecord journeyRelation) {
+        JourneyRelationStructure mapped = new JourneyRelationStructure();
+        if (journeyRelation.getJourneyRelationType() != null) {
+            mapped.setJourneyRelationType(
+                    JourneyRelationTypeEnumeration.valueOf(journeyRelation.getJourneyRelationType().toString())
+            );
+        }
+        mapped.setCallInfo(convert(journeyRelation.getCallInfo()));
+        mapped.setJourneyParts(convertRelatedJourneyParts(journeyRelation.getJourneyParts()));
+        if (!isNullOrEmpty(journeyRelation.getRelatedJourneys())) {
+            for (RelatedJourneyRecord relatedJourney : journeyRelation.getRelatedJourneys()) {
+                mapped.getRelatedJourneies().add(convert(relatedJourney));
+            }
+        }
+        return mapped;
+    }
+
+    private static RelatedJourney convert(RelatedJourneyRecord relatedJourney) {
+        RelatedJourney mapped = new RelatedJourney();
+        if (relatedJourney.getFramedVehicleJourneyRef() != null) {
+            mapped.setFramedVehicleJourneyRef(convert(relatedJourney.getFramedVehicleJourneyRef()));
+        }
+        mapped.setLineRef(setValue(LineRef.class, relatedJourney.getLineRef()));
+        mapped.setTrainNumberRef(setValue(TrainNumberRefStructure.class, relatedJourney.getTrainNumberRef()));
+        mapped.setOperatorRef(setValue(OperatorRefStructure.class, relatedJourney.getOperatorRef()));
+        mapped.setParticipantRef(setValue(RequestorRef.class, relatedJourney.getParticipantRef()));
+        mapped.setCallInfo(convert(relatedJourney.getCallInfo()));
+        mapped.setJourneyParts(convertRelatedJourneyParts(relatedJourney.getJourneyParts()));
+        return mapped;
+    }
+
+    private static RelatedCallStructure convert(RelatedCallRecord call) {
+        if (call == null) {
+            return null;
+        }
+        RelatedCallStructure mapped = new RelatedCallStructure();
+        mapped.setStopPointRef(setValue(StopPointRefStructure.class, call.getStopPointRef()));
+        if (call.getOrder() != null) {
+            mapped.setOrder(BigInteger.valueOf(call.getOrder()));
+        }
+        if (!isNullOrEmpty(call.getStopPointNames())) {
+            mapped.getStopPointNames().addAll(
+                    setTranslatedValues(NaturalLanguageStringStructure.class, call.getStopPointNames())
+            );
+        }
+        mapped.setAimedDepartureTime(convertDate(call.getAimedDepartureTime()));
+        mapped.setAimedArrivalTime(convertDate(call.getAimedArrivalTime()));
+        return mapped;
     }
 }

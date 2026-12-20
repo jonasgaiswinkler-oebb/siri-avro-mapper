@@ -14,6 +14,7 @@ import java.io.IOException;
 import static org.entur.avro.realtime.siri.converter.Converter.avro2Jaxb;
 import static org.entur.avro.realtime.siri.converter.Converter.jaxb2Avro;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class TestSiriETConverter extends Helper {
 
@@ -34,6 +35,21 @@ public class TestSiriETConverter extends Helper {
         Siri siri = avro2Jaxb(siriRecord);
 
         assertEquals(SiriXml.toXml(s), SiriXml.toXml(siri));
+    }
+
+    @Test
+    public void testConvertJourneyRelationsAndCallFields() throws XMLStreamException, JAXBException, IOException {
+        Siri s = SiriXml.parseXml(init("src/test/resources/et-journey-relations.xml"));
+
+        SiriRecord siriRecord = SiriRecord.getDecoder().decode(SiriRecord.getEncoder().encode(jaxb2Avro(s)));
+        String roundTripped = SiriXml.toXml(avro2Jaxb(siriRecord));
+
+        assertEquals(SiriXml.toXml(s), roundTripped);
+        for (String element : new String[]{"<Delay>", "<TrainNumberRef>", "<JourneyPartInfo>", "<CompoundTrainRef>",
+                "<JourneyRelationType>SplitsIntoJourneys", "<RelatedJourney>", "<CallInfo>", "<CallNote",
+                "<ArrivalPredictionUnknown", "<DeparturePredictionUnknown", "<ActualQuayRef>", "<ExpectedQuayName"}) {
+            assertTrue(roundTripped.contains(element), element);
+        }
     }
 
     @Test

@@ -5,8 +5,12 @@ import org.entur.avro.realtime.siri.model.EstimatedJourneyVersionFrameRecord;
 import org.entur.avro.realtime.siri.model.EstimatedTimetableDeliveryRecord;
 import org.entur.avro.realtime.siri.model.EstimatedVehicleJourneyRecord;
 import org.entur.avro.realtime.siri.model.FramedVehicleJourneyRefRecord;
+import org.entur.avro.realtime.siri.model.JourneyPartInfoRecord;
+import org.entur.avro.realtime.siri.model.JourneyRelationRecord;
 import org.entur.avro.realtime.siri.model.PassengerCapacityRecord;
 import org.entur.avro.realtime.siri.model.RecordedCallRecord;
+import org.entur.avro.realtime.siri.model.RelatedCallRecord;
+import org.entur.avro.realtime.siri.model.RelatedJourneyRecord;
 import org.entur.avro.realtime.siri.model.StopAssignmentRecord;
 import org.entur.avro.realtime.siri.model.VehicleOccupancyRecord;
 import org.w3c.dom.Element;
@@ -19,8 +23,13 @@ import uk.org.siri.siri21.EstimatedVehicleJourney;
 import uk.org.siri.siri21.EstimatedVersionFrameStructure;
 import uk.org.siri.siri21.Extensions;
 import uk.org.siri.siri21.FramedVehicleJourneyRefStructure;
+import uk.org.siri.siri21.JourneyPartInfoStructure;
+import uk.org.siri.siri21.JourneyRelationStructure;
+import uk.org.siri.siri21.JourneyRelationsStructure;
 import uk.org.siri.siri21.PassengerCapacityStructure;
 import uk.org.siri.siri21.RecordedCall;
+import uk.org.siri.siri21.RelatedCallStructure;
+import uk.org.siri.siri21.RelatedJourney;
 import uk.org.siri.siri21.StopAssignmentStructure;
 import uk.org.siri.siri21.VehicleOccupancyStructure;
 
@@ -115,6 +124,12 @@ public class EstimatedTimetableDeliveryConverter extends Jaxb2AvroEnumConverter 
                 .setRecordedCalls(convert(estimatedVehicleJourney.getRecordedCalls()))
                 .setEstimatedCalls(convert(estimatedVehicleJourney.getEstimatedCalls()))
                 .setIsCompleteStopSequence(estimatedVehicleJourney.isIsCompleteStopSequence())
+                .setDelay(convert(estimatedVehicleJourney.getDelay()))
+                .setTrainNumbers(estimatedVehicleJourney.getTrainNumbers() != null ?
+                        getValues(estimatedVehicleJourney.getTrainNumbers().getTrainNumberReves()) : Collections.emptyList())
+                .setJourneyParts(estimatedVehicleJourney.getJourneyParts() != null ?
+                        convertJourneyParts(estimatedVehicleJourney.getJourneyParts().getJourneyPartInfos()) : Collections.emptyList())
+                .setJourneyRelations(convert(estimatedVehicleJourney.getJourneyRelations()))
                 .build();
 
     }
@@ -183,6 +198,7 @@ public class EstimatedTimetableDeliveryConverter extends Jaxb2AvroEnumConverter 
                 .setDepartureStopAssignments(convertStopAssignments(call.getDepartureStopAssignments()))
                 .setRecordedDepartureOccupancies(convertOccupancies(call.getRecordedDepartureOccupancies()))
                 .setRecordedDepartureCapacities(convertCapacities(call.getRecordedDepartureCapacities()))
+                .setCallNotes(convertNames(call.getCallNotes()))
 //                .setExtensions(convert(call.getExtensions()))
                 .build();
     }
@@ -231,6 +247,9 @@ public class EstimatedTimetableDeliveryConverter extends Jaxb2AvroEnumConverter 
                 .setDepartureStopAssignments(convertStopAssignments(call.getDepartureStopAssignments()))
                 .setExpectedDepartureOccupancies(convertOccupancies(call.getExpectedDepartureOccupancies()))
                 .setExpectedDepartureCapacities(convertCapacities(call.getExpectedDepartureCapacities()))
+                .setCallNotes(convertNames(call.getCallNotes()))
+                .setArrivalPredictionUnknown(call.getArrivalPredictionUnknown() != null ? Boolean.TRUE : null)
+                .setDeparturePredictionUnknown(call.getDeparturePredictionUnknown() != null ? Boolean.TRUE : null)
 //                .setExtensions(convert(call.getExtensions()))
                 .build();
     }
@@ -315,6 +334,10 @@ public class EstimatedTimetableDeliveryConverter extends Jaxb2AvroEnumConverter 
                 records.add(StopAssignmentRecord.newBuilder()
                         .setAimedQuayRef(getValue(stopAssignment.getAimedQuayRef()))
                         .setExpectedQuayRef(getValue(stopAssignment.getExpectedQuayRef()))
+                        .setActualQuayRef(getValue(stopAssignment.getActualQuayRef()))
+                        .setAimedQuayNames(convertNames(stopAssignment.getAimedQuayNames()))
+                        .setExpectedQuayNames(convertNames(stopAssignment.getExpectedQuayNames()))
+                        .setActualQuayNames(convertNames(stopAssignment.getActualQuayNames()))
                         .build()
                 );
             }
@@ -328,6 +351,78 @@ public class EstimatedTimetableDeliveryConverter extends Jaxb2AvroEnumConverter 
             return null;
         }
         return arrivalStatus.name();
+    }
+
+    private static List<JourneyPartInfoRecord> convertJourneyParts(List<? extends JourneyPartInfoStructure> journeyParts) {
+        if (isNullOrEmpty(journeyParts)) {
+            return Collections.emptyList();
+        }
+        List<JourneyPartInfoRecord> records = new ArrayList<>();
+        for (JourneyPartInfoStructure journeyPart : journeyParts) {
+            records.add(JourneyPartInfoRecord.newBuilder()
+                    .setJourneyPartRef(journeyPart.getJourneyPartRef())
+                    .setTrainNumberRef(getValue(journeyPart.getTrainNumberRef()))
+                    .setOperatorRef(getValue(journeyPart.getOperatorRef()))
+                    .setCompoundTrainRef(getValue(journeyPart.getCompoundTrainRef()))
+                    .setFromStopPointRef(getValue(journeyPart.getFromStopPointRef()))
+                    .setToStopPointRef(getValue(journeyPart.getToStopPointRef()))
+                    .setStartTime(convert(journeyPart.getStartTime()))
+                    .setEndTime(convert(journeyPart.getEndTime()))
+                    .build()
+            );
+        }
+        return records;
+    }
+
+    private static List<JourneyPartInfoRecord> convert(RelatedJourney.JourneyParts journeyParts) {
+        if (journeyParts == null) {
+            return Collections.emptyList();
+        }
+        return convertJourneyParts(journeyParts.getJourneyPartInfos());
+    }
+
+    private static List<JourneyRelationRecord> convert(JourneyRelationsStructure journeyRelations) {
+        if (journeyRelations == null || isNullOrEmpty(journeyRelations.getJourneyRelations())) {
+            return Collections.emptyList();
+        }
+        List<JourneyRelationRecord> records = new ArrayList<>();
+        for (JourneyRelationStructure journeyRelation : journeyRelations.getJourneyRelations()) {
+            List<RelatedJourneyRecord> relatedJourneys = new ArrayList<>();
+            for (RelatedJourney relatedJourney : journeyRelation.getRelatedJourneies()) {
+                relatedJourneys.add(RelatedJourneyRecord.newBuilder()
+                        .setFramedVehicleJourneyRef(convert(relatedJourney.getFramedVehicleJourneyRef()))
+                        .setLineRef(getValue(relatedJourney.getLineRef()))
+                        .setTrainNumberRef(getValue(relatedJourney.getTrainNumberRef()))
+                        .setOperatorRef(getValue(relatedJourney.getOperatorRef()))
+                        .setParticipantRef(getValue(relatedJourney.getParticipantRef()))
+                        .setCallInfo(convert(relatedJourney.getCallInfo()))
+                        .setJourneyParts(convert(relatedJourney.getJourneyParts()))
+                        .build()
+                );
+            }
+            records.add(JourneyRelationRecord.newBuilder()
+                    .setJourneyRelationType(journeyRelation.getJourneyRelationType() != null ?
+                            journeyRelation.getJourneyRelationType().name() : null)
+                    .setCallInfo(convert(journeyRelation.getCallInfo()))
+                    .setJourneyParts(convert(journeyRelation.getJourneyParts()))
+                    .setRelatedJourneys(relatedJourneys)
+                    .build()
+            );
+        }
+        return records;
+    }
+
+    private static RelatedCallRecord convert(RelatedCallStructure call) {
+        if (call == null) {
+            return null;
+        }
+        return RelatedCallRecord.newBuilder()
+                .setStopPointRef(getValue(call.getStopPointRef()))
+                .setOrder(convert(call.getOrder()))
+                .setStopPointNames(convertNames(call.getStopPointNames()))
+                .setAimedDepartureTime(convert(call.getAimedDepartureTime()))
+                .setAimedArrivalTime(convert(call.getAimedArrivalTime()))
+                .build();
     }
 
 }
