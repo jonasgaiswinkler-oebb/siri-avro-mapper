@@ -3,12 +3,15 @@ package org.entur.avro.realtime.siri.converter.avro2jaxb;
 import org.entur.avro.realtime.siri.converter.CommonConverter;
 import uk.org.siri.siri21.AdviceTypeEnumeration;
 import uk.org.siri.siri21.AirSubmodesOfTransportEnumeration;
+import uk.org.siri.siri21.AlertCauseEnumeration;
 import uk.org.siri.siri21.BusSubmodesOfTransportEnumeration;
 import uk.org.siri.siri21.CoachSubmodesOfTransportEnumeration;
 import uk.org.siri.siri21.MetroSubmodesOfTransportEnumeration;
 import uk.org.siri.siri21.OccupancyEnumeration;
 import uk.org.siri.siri21.RailSubmodesOfTransportEnumeration;
+import uk.org.siri.siri21.RelatedToEnumeration;
 import uk.org.siri.siri21.RoutePointTypeEnumeration;
+import uk.org.siri.siri21.ServiceConditionEnumeration;
 import uk.org.siri.siri21.SeverityEnumeration;
 import uk.org.siri.siri21.SituationSourceTypeEnumeration;
 import uk.org.siri.siri21.TramSubmodesOfTransportEnumeration;
@@ -140,5 +143,30 @@ public class Avro2JaxbEnumConverter extends CommonConverter {
             return null;
         }
         return WorkflowStatusEnumeration.valueOf(progress.toString());
+    }
+
+    static AlertCauseEnumeration convertAlertCause(CharSequence alertCause) {
+        if (alertCause == null) {
+            return null;
+        }
+        return AlertCauseEnumeration.valueOf(alertCause.toString());
+    }
+
+    static RelatedToEnumeration convertRelatedAs(CharSequence relatedAs) {
+        if (relatedAs == null) {
+            return null;
+        }
+        return RelatedToEnumeration.valueOf(relatedAs.toString());
+    }
+
+    static List<ServiceConditionEnumeration> convertConditions(List<CharSequence> conditions) {
+        if (conditions == null) {
+            return Collections.emptyList();
+        }
+        List<ServiceConditionEnumeration> result = new ArrayList<>();
+        for (CharSequence condition : conditions) {
+            result.add(ServiceConditionEnumeration.valueOf(condition.toString()));
+        }
+        return result;
     }
 }

@@ -3,13 +3,16 @@ package org.entur.avro.realtime.siri.converter.jaxb2avro;
 import org.entur.avro.realtime.siri.converter.CommonConverter;
 import org.entur.avro.realtime.siri.model.AdviceTypeEnum;
 import org.entur.avro.realtime.siri.model.AirSubmodesEnum;
+import org.entur.avro.realtime.siri.model.AlertCauseEnum;
 import org.entur.avro.realtime.siri.model.BusSubmodesEnum;
 import org.entur.avro.realtime.siri.model.CoachSubmodesEnum;
 import org.entur.avro.realtime.siri.model.MetroSubmodesEnum;
 import org.entur.avro.realtime.siri.model.OccupancyEnum;
 import org.entur.avro.realtime.siri.model.RailSubmodesEnum;
+import org.entur.avro.realtime.siri.model.RelatedToEnum;
 import org.entur.avro.realtime.siri.model.ReportTypeEnum;
 import org.entur.avro.realtime.siri.model.RoutePointTypeEnum;
+import org.entur.avro.realtime.siri.model.ServiceConditionEnum;
 import org.entur.avro.realtime.siri.model.SeverityEnum;
 import org.entur.avro.realtime.siri.model.TramSubmodesEnum;
 import org.entur.avro.realtime.siri.model.VehicleModeEnum;
@@ -18,13 +21,16 @@ import org.entur.avro.realtime.siri.model.WaterSubmodesEnum;
 import org.entur.avro.realtime.siri.model.WorkflowStatusEnum;
 import uk.org.siri.siri21.AdviceTypeEnumeration;
 import uk.org.siri.siri21.AirSubmodesOfTransportEnumeration;
+import uk.org.siri.siri21.AlertCauseEnumeration;
 import uk.org.siri.siri21.BusSubmodesOfTransportEnumeration;
 import uk.org.siri.siri21.CoachSubmodesOfTransportEnumeration;
 import uk.org.siri.siri21.MetroSubmodesOfTransportEnumeration;
 import uk.org.siri.siri21.OccupancyEnumeration;
 import uk.org.siri.siri21.RailSubmodesOfTransportEnumeration;
+import uk.org.siri.siri21.RelatedToEnumeration;
 import uk.org.siri.siri21.ReportTypeEnumeration;
 import uk.org.siri.siri21.RoutePointTypeEnumeration;
+import uk.org.siri.siri21.ServiceConditionEnumeration;
 import uk.org.siri.siri21.SeverityEnumeration;
 import uk.org.siri.siri21.TramSubmodesOfTransportEnumeration;
 import uk.org.siri.siri21.VehicleModesEnumeration;
@@ -102,6 +108,31 @@ public class Jaxb2AvroEnumConverter extends CommonConverter {
             return null;
         }
         return WorkflowStatusEnum.valueOf(progress.name()).name();
+    }
+
+    static String convert(AlertCauseEnumeration alertCause) {
+        if (alertCause == null) {
+            return null;
+        }
+        return AlertCauseEnum.valueOf(alertCause.name()).name();
+    }
+
+    static String convert(RelatedToEnumeration relatedAs) {
+        if (relatedAs == null) {
+            return null;
+        }
+        return RelatedToEnum.valueOf(relatedAs.name()).name();
+    }
+
+    static List<CharSequence> convertConditions(List<ServiceConditionEnumeration> conditions) {
+        if (conditions == null) {
+            return Collections.emptyList();
+        }
+        List<CharSequence> result = new ArrayList<>();
+        for (ServiceConditionEnumeration condition : conditions) {
+            result.add(ServiceConditionEnum.valueOf(condition.name()).name());
+        }
+        return result;
     }
 
     static String convert(WaterSubmodesOfTransportEnumeration submode) {

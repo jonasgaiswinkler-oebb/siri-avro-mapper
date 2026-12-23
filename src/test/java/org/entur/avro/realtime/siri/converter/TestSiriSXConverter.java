@@ -13,6 +13,7 @@ import java.io.IOException;
 import static org.entur.avro.realtime.siri.converter.Converter.avro2Jaxb;
 import static org.entur.avro.realtime.siri.converter.Converter.jaxb2Avro;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class TestSiriSXConverter extends Helper {
 
@@ -36,6 +37,21 @@ public class TestSiriSXConverter extends Helper {
         assertEquals(SiriXml.toXml(s), SiriXml.toXml(siri));
     }
 
+
+    @Test
+    public void testConvertReferencesConditionsAndTrainNumbers() throws XMLStreamException, JAXBException, IOException {
+        Siri s = SiriXml.parseXml(init("src/test/resources/sx-references-conditions-train-numbers.xml"));
+
+        SiriRecord siriRecord = SiriRecord.getDecoder().decode(SiriRecord.getEncoder().encode(jaxb2Avro(s)));
+        String roundTripped = SiriXml.toXml(avro2Jaxb(siriRecord));
+
+        assertEquals(SiriXml.toXml(s), roundTripped);
+        for (String element : new String[]{"<CountryRef>at</CountryRef>", "<RelatedToRef>", "<RelatedAs>effect",
+                "<Name xml:lang=\"de\">TST</Name>", "<AlertCause>unknown", "<TrainNumberRef>TST:TrainNumber:101",
+                "<Condition>replacementRide", "<Condition>disruption", "<AdviceType>useReplacementBus"}) {
+            assertTrue(roundTripped.contains(element), element);
+        }
+    }
 
     @Test
     public void testNativeAvroSerializtion() throws XMLStreamException, JAXBException, IOException {

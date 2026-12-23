@@ -82,7 +82,7 @@
         <dependency>
             <groupId>com.github.jonasgaiswinkler-oebb</groupId>
             <artifactId>siri-avro-model</artifactId>
-            <version>f08eb2c789</version>
+            <version>6f60bd8462</version>
         </dependency>
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
