@@ -27,6 +27,8 @@ public class TestSiriSXConverter extends Helper {
     @Test
     public void testConvert() throws XMLStreamException, JAXBException {
         Siri s = SiriXml.parseXml(xml);
+        // Before jaxb2Avro: reading lazily initialised JAXB lists (e.g. Keywords) adds empty elements to s
+        String expected = SiriXml.toXml(s);
 
         printStats(s);
 
@@ -34,18 +36,20 @@ public class TestSiriSXConverter extends Helper {
 
         Siri siri = avro2Jaxb(siriRecord);
 
-        assertEquals(SiriXml.toXml(s), SiriXml.toXml(siri));
+        assertEquals(expected, SiriXml.toXml(siri));
     }
 
 
     @Test
     public void testConvertReferencesConditionsAndTrainNumbers() throws XMLStreamException, JAXBException, IOException {
         Siri s = SiriXml.parseXml(init("src/test/resources/sx-references-conditions-train-numbers.xml"));
+        String expected = SiriXml.toXml(s);
 
         SiriRecord siriRecord = SiriRecord.getDecoder().decode(SiriRecord.getEncoder().encode(jaxb2Avro(s)));
         String roundTripped = SiriXml.toXml(avro2Jaxb(siriRecord));
 
-        assertEquals(SiriXml.toXml(s), roundTripped);
+        assertEquals(expected, roundTripped);
+        assertTrue(!roundTripped.contains("<Keywords"), "empty Keywords is not valid SIRI");
         for (String element : new String[]{"<CountryRef>at</CountryRef>", "<RelatedToRef>", "<RelatedAs>effect",
                 "<Name xml:lang=\"de\">TST</Name>", "<AlertCause>unknown", "<TrainNumberRef>TST:TrainNumber:101",
                 "<Condition>replacementRide", "<Condition>disruption", "<AdviceType>useReplacementBus"}) {

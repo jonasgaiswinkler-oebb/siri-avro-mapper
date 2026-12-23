@@ -179,7 +179,7 @@ public class SituationExchangeDeliveryConverter extends Avro2JaxbEnumConverter {
         if (situation.getReportType() != null) {
             element.setReportType(convertReportType(situation.getReportType()));
         }
-        if (situation.getKeywords() != null) {
+        if (!isNullOrEmpty(situation.getKeywords())) {
             element.getKeywords().addAll(convertStringList(situation.getKeywords()));
         }
         if (situation.getPlanned() != null) {

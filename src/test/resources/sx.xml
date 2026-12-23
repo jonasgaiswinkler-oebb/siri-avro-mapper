@@ -23,7 +23,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -42,7 +41,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -60,7 +58,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Majorstuen og Årvoll senter</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Majorstuen and Årvoll senter</Summary>
 					<Description xml:lang="NO">Avgangen fra Majorstuen kl. 07:55 er innstilt til Årvoll senter på grunn av en feil på transportmiddelet.</Description>
@@ -187,7 +184,6 @@
 					<UndefinedReason/>
 					<Priority>4</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget stopper ekstra på Tøyen-Snippen-Movatn-Åneby-Varingskollen-Hakadal.</Summary>
 					<Summary xml:lang="EN">The train will make an extra stop at Tøyen-Snippen-Movatn-Åneby-Varingskollen-Hakadal..</Summary>
 					<Description xml:lang="NO">Toget stopper ekstra på Tøyen-Snippen-Movatn-Åneby-Varingskollen-Hakadal.</Description>
@@ -218,7 +214,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -236,7 +231,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen kjøres med buss</Summary>
 					<Summary xml:lang="EN">Bus replacement service</Summary>
 					<Description xml:lang="NO">Avgang fra Kjelsås og Majorstuen kl. 07:36, 08:23, 09:16, 10:03, 10:56, 11:43, 12:36, 13:23, 14:16, 15:03, 15:56, 16:43, 17:36 og 18:23 blir kjørt med buss. Vær oppmerksom på at flere holdeplasser betjenes fra andre plattformer eller ikke betjenes i det hele tatt.</Description>
@@ -307,7 +301,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Grorud T og Bjerke</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Grorud T and Bjerke</Summary>
 					<Description xml:lang="NO">Avgangen fra Grorud T kl. 08:12 er innstilt til Bjerke på grunn av en hendelse.</Description>
@@ -381,7 +374,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Omkjøring</Summary>
 					<Summary xml:lang="EN">Diversion</Summary>
 					<Description xml:lang="NO">Trikk 13 og trikk 19 har forsinkelser retning Ljabru fra Oslo Hospital grunnet driftstans. </Description>
@@ -417,7 +409,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Holdeplassen Randen betjenes ikke av linje 143.</Summary>
 					<Description xml:lang="NO">Reisende henvises til Tessand Ottadalsvegen, Kvitlandet eller Ringneset. </Description>
 					<InfoLinks>
@@ -459,7 +450,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Midlertidig stengt </Summary>
 					<Description xml:lang="NO">Nærmeste betjente holdeplass er Nybu eller Martin Speisveg</Description>
 					<InfoLinks>
@@ -495,7 +485,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -514,7 +503,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -533,7 +521,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -551,7 +538,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Viktig informasjon!</Summary>
 					<Description xml:lang="NO">Billett må kjøpes på nett eller i app senest 15 minutter før påstigning for at bussen skal kjøre innom holdeplassen. </Description>
 					<Description xml:lang="EN">NB! VY190 - Ticket must be purchased in advance.  Tickets must be purchased online or on mobile no later than 15 minutes before boarding for the bus to stop at the stop. Does not apply from Oslo bus terminal and Kristiansand bus station, the buses will always stop here. </Description>
@@ -1909,7 +1895,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Stoppestedet Løkendalen er flyttet</Summary>
 					<Summary xml:lang="EN">The stop Løkendalen has been moved</Summary>
 					<Description xml:lang="NO">På grunn av feil ved er stoppestedet Løkendalen flyttet ca. 200 mete, til Irisveien</Description>
@@ -1987,7 +1972,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Stoppestedet Smedstua betjenes ikke av Flybussen</Summary>
 					<Description>Stoppestedet Smedstua er stengt for avstigning grunnet vegarbeid. Nærmeste stopp for avstigning er Haavard Martinsens vei.</Description>
 					<Affects>
@@ -2042,7 +2026,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 15 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 15 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Kopperud kl. 07:56 i retning Oslo lufthavn er ca. 15 minutter forsinket. Forsinkelsen skyldes en feil på transportmiddelet.. </Description>
@@ -2070,7 +2053,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Kjelsås stasjon kl. 07:56 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -2189,7 +2171,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Stoppestedet Frogner plass er flyttet</Summary>
 					<Summary xml:lang="EN">The stop Frogner plass has been moved</Summary>
 					<Description xml:lang="NO">På grunn av vedlikeholdsarbeid er stoppestedet Frogner plass flyttet ca. 50 meter i retning Frogner (Frognerveien, ved siden av Kiwi).</Description>
@@ -2217,7 +2198,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Linje 11 og 12 flere holdeplasser blir ikke betjent. </Summary>
 					<Summary xml:lang="EN">Lines 11 and 12 more stops will not be served</Summary>
 					<Description xml:lang="NO">Linje 11 og 12 stopper ikke på Doktor smiths vei, Glads vei, Grefsenplatået, Grefsen stadion, Kjelsåsallen, Kjelsås utgående. Dette skyldes avsporing med en trikk. </Description>
@@ -2251,7 +2231,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Bussen stopper ikke lengre på Alléen</Summary>
 					<Summary xml:lang="EN">The bus will no longer serve Alléen</Summary>
 					<Description xml:lang="NO">Benytt nærmeste holdeplass Treskeveien eller Skuronnveien.</Description>
@@ -2298,7 +2277,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Stopper ikke på Rolvsrud, Løkenåsfaret og Skåreråsen</Summary>
 					<Summary xml:lang="EN">Not stopping at Rolvsrud, Løkenåsfaret and Skåreråsen</Summary>
 					<Description xml:lang="NO">Buss 125E stopper ikke på Rolvsrud, Løkenåsfaret og Skåreråsen.</Description>
@@ -2333,7 +2311,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Stopper ikke på Løren</Summary>
 					<Summary xml:lang="EN">Not stopping at Løren</Summary>
 					<Description xml:lang="NO">Linje 4 stopper ikke på Løren inntil videre grunnet en brannalarm</Description>
@@ -2374,7 +2351,6 @@
 					<UndefinedReason/>
 					<Priority>5</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Vennligst ta neste tog mellomStabekk og Skøyen.</Summary>
 					<Summary xml:lang="EN">Please take the next train betweenStabekk og Skøyen.</Summary>
 					<Description xml:lang="NO">Vennligst ta neste tog mellomStabekk og Skøyen.</Description>
@@ -2417,7 +2393,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 10 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 10 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Vestli T kl. 04:12 i retning Jernbanetorget er ca. 10 minutter forsinket. Forsinkelsen skyldes mye snø, glatt føre og vanskelige kjøreforhold.. </Description>
@@ -2445,7 +2420,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 12 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 12 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Holmlia stasjon kl. 09:13 i retning Langteigåsen er ca. 12 minutter forsinket. Forsinkelsen skyldes en feil på transportmiddelet.. </Description>
@@ -2474,7 +2448,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -2505,7 +2478,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -2524,7 +2496,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -2542,7 +2513,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 10 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 10 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Åsbråten kl. 12:08 i retning Grorud T er ca. 10 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -2569,7 +2539,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Ubetjent for alle ruter unntatt B81 - bybussen betjener holdeplassen</Summary>
 					<InfoLinks>
 						<InfoLink>
@@ -2601,7 +2570,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -2619,7 +2587,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Rabatt / Discount</Summary>
 					<Description xml:lang="NO">For øyeblikket er det ikke mulig å bestille rabatterte tur/retur billetter for skibussen på vy.no eller i Vy-appen. Vennligst benytt reiseplanleggeren på www.vybuss.no for å bestille rabatterte billetter. (Ved kjøp, legg inn både tur- og returdato).</Description>
 					<Description xml:lang="EN">At the moment, it is not possible to order discounted round trip tickets for the ski bus at vy.no or in the Vy app. Please use www.vybuss.no to order discounted tickets.</Description>
@@ -2655,7 +2622,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Skåreråsen og Skåreråsen</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Skåreråsen and Skåreråsen</Summary>
 					<Description xml:lang="NO">Avgangen fra Nesåsen kl. 04:50 er innstilt mellom Skåreråsen og Skåreråsen på grunn av veiarbeid langs ruta, som skaper kø.</Description>
@@ -2699,7 +2665,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Trikk 13 snur ved Øraker</Summary>
 					<Description xml:lang="NO">Får ikke betjent Jar og Bekkestua. Dette grunnet feil med signalanlegget.</Description>
 					<Affects>
@@ -2742,7 +2707,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Plattformarbeid på Steinkjer stasjon. Togene i spor 1 stopper i søndre del av plattformen</Summary>
 					<Affects>
 						<StopPoints>
@@ -2767,7 +2731,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplass Bakketoppen flytta </Summary>
 					<Description>Haldeplass Bakketoppen, i retning mot Støbotn blir flytta ca. 40 m. i retning mot Støbotn inntil vidare.</Description>
 					<Affects>
@@ -2822,7 +2785,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Gjelleråsen holdeplass er stengt og kan ikke betjenes. </Summary>
 					<Affects>
 						<StopPoints>
@@ -2850,7 +2812,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Øsken og Smedsrud</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Øsken and Smedsrud</Summary>
 					<Description xml:lang="NO">Avgangen fra Løken kl. 08:05 er innstilt mellom Øsken og Smedsrud på grunn av underkjølt regn, glatt føre og vanskelige kjøreforhold.</Description>
@@ -2894,7 +2855,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Huk og Karenslyst allé</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Huk and Karenslyst allé</Summary>
 					<Description xml:lang="NO">Avgangen fra Huk kl. 06:17 er innstilt til Karenslyst allé på grunn av en hendelse.</Description>
@@ -2953,7 +2913,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Billett må kjøpes på forhånd FB65</Summary>
 					<Description xml:lang="NO">Billetten kjøpes på nett eller mobil senest 15 minutter før påstigning for at bussen skal kjøre innom holdeplassen. </Description>
 					<Description xml:lang="EN">The ticket must be purchased online or on mobile at least 15 minutes before boarding in order for the bus to arrive at this bus stop.</Description>
@@ -3009,7 +2968,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>H.plass stengt grunnet anleggsarbeid.</Summary>
 					<Affects>
 						<StopPoints>
@@ -3037,7 +2995,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>FB65 - Avgangstid er tilpasset flyankomst</Summary>
 					<Description xml:lang="NO">Avgangstid fra flyplassen er tilpasset flyankomst. Avgang kan fremskyndes noe, hvis fly lander før oppsatt tid.</Description>
 					<Description xml:lang="EN">Departure time from the airport is adjusted according to flight arrival, and can be expedited, if a plane is ahead of schedule.</Description>
@@ -3078,7 +3035,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -3096,7 +3052,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Billett må kjøpes på forhånd! (bestillingsstopp)</Summary>
 					<Description xml:lang="NO">Billett må kjøpes på nett eller mobil senest 15 minutter før påstigning for at bussen skal kjøre innom holdeplassen. (Gjelder ikke fra Oslo bussterminal og Oslo lufthavn). </Description>
 					<Description xml:lang="EN">Tickets must be purchased online or from mobile no later than 15 minutes before boarding for the bus to stop at the stop. (Does not apply from Oslo bus terminal and Oslo airport). </Description>
@@ -5415,7 +5370,6 @@
 					<UndefinedReason/>
 					<Priority>5</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget forventes å bli forsinket. Dette skyldes feil på en sporveksel. Bane NOR jobber med å rette feilen.</Summary>
 					<Summary xml:lang="EN">Unfortunately, we expect to be delayed. This is due to an issue with a railway switch. Bane NOR is working to correct the issue.</Summary>
 					<Description xml:lang="NO">Toget forventes å bli forsinket. Dette skyldes feil på en sporveksel. Bane NOR jobber med å rette feilen.</Description>
@@ -5437,7 +5391,6 @@
 					<UndefinedReason>02:29:01</UndefinedReason>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Description>Busstopp betjenes ikke ved glatt føre. </Description>
 					<Affects>
 						<StopPoints>
@@ -5467,7 +5420,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Fra mandag 9. januar starter arbeidet med ombygging av Trondheim S.</Summary>
 					<Description xml:lang="NO">I forbindelse med dette ber vi reisende være oppmerksom på sporendringer. Følg med på skilting og monitorer, og hold deg gjerne oppdatert i Nå-appen</Description>
 					<InfoLinks>
@@ -5498,7 +5450,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Omkjøring</Summary>
 					<Summary xml:lang="EN">Diversion</Summary>
 					<Description xml:lang="NO">Buss 70 har en omkjøring og stopper ikke mellom Sandstuveien og Ryen T.Dette skyldes defekt bom ved Sandstueveien.</Description>
@@ -5530,7 +5481,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -5560,7 +5510,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Linje 19 går via Briskeby</Summary>
 					<Description xml:lang="NO">Grunnet feilparkert bil i Hegdehaugsveien som sperrer for trikken.</Description>
 					<Detail xml:lang="NO">Betjener ikke holdeplassene Bogstadveien, Homansbyen, Holbergs plass</Detail>
@@ -5592,7 +5541,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -5610,7 +5558,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplass stengd 9. januar - 11. januar</Summary>
 					<Description>Haldeplass &quot;Lindås senter&quot; er ikkje i bruk i perioden måndag 9. januar - onsdag 11. januar. Dette på grunn av vegarbeid i Kolåsvegen. Alternativ haldeplass er ved snuplass utanfor Lindåshallen.</Description>
 					<Affects>
@@ -5640,7 +5587,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -5659,7 +5605,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -5677,7 +5622,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 10 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 10 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Skøyen kl. 09:32 i retning Sandvika bussterminal er ca. 10 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -5705,7 +5649,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Majorstuen kl. 15:23 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -5818,7 +5761,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 20 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 20 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Dikemark kl. 08:29 i retning Asker stasjon er ca. 20 minutter forsinket. Forsinkelsen skyldes en hendelse.. </Description>
@@ -5845,7 +5787,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Midlertidig stengt</Summary>
 					<Description xml:lang="NO">Nærmeste holdeplass er Dovrefjell Hotell</Description>
 					<InfoLinks>
@@ -5878,7 +5819,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -5897,7 +5837,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -5915,7 +5854,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Innstilt Sentrum - Grønnebakkan pga. vegarbeid.</Summary>
 					<Affects>
 						<Networks>
@@ -5953,7 +5891,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 20 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 20 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Furusetsenter kl. 07:37 i retning Vilberg barneskole er ca. 20 minutter forsinket. Forsinkelsen skyldes en feil på transportmiddelet.. </Description>
@@ -5979,7 +5916,6 @@
 						<EndTime>2023-08-18T08:34:00+02:00</EndTime>
 					</ValidityPeriod>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Større forsinkelser må påregnes til og fra Jeløy- vær ute i god tid.</Summary>
 					<Description>Større forsinkelser må påregnes til og fra Jeløy- vær ute i god tid.</Description>
 					<Affects>
@@ -6014,7 +5950,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplass Stanghelle nord stengd frå 9. januar</Summary>
 					<Description>Haldeplass Stanghelle nord er stengd frå måndag 9. januar og i ca. 3-4 veker pga. vegarbeid. Medan vegen er stengd blir alternativ haldeplass Stanghelle sør. </Description>
 					<Affects>
@@ -6147,7 +6082,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Lang ventetid</Summary>
 					<Description>Ambulansetransport</Description>
 					<Affects>
@@ -6177,7 +6111,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Morgenrushtid</Summary>
 					<Summary xml:lang="EN">Rush hour trafic</Summary>
 					<Description xml:lang="NO">Flere avganger er dessverre forsinket på grunn av mye trafikk og kø.</Description>
@@ -6231,7 +6164,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Innstilt inntil videre pga. omdisponering av fartøy. Vi beklager!</Summary>
 					<Affects>
 						<StopPoints>
@@ -6260,7 +6192,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -6278,7 +6209,6 @@
 					<UndefinedReason>02:28:36</UndefinedReason>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Description>Stoppet er flyttet til krysset Ramnflogveien og Slettvollveien pga veiarbeide i Hellåsveien.</Description>
 					<Affects>
 						<StopPoints>
@@ -6304,7 +6234,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -6335,7 +6264,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -6354,7 +6282,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -6373,7 +6300,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -6392,7 +6318,6 @@
 					<UndefinedReason/>
 					<Priority>5</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -6410,7 +6335,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Slemmestad kl. 06:28 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -6539,7 +6463,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -6558,7 +6481,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -6588,7 +6510,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>VY51 Hemsedal-transferKjøp på forhånd</Summary>
 					<Description xml:lang="NO">Billett må kjøpes på forhånd. Bestillingsfrist er 24 timer før avgang. </Description>
 					<Description xml:lang="EN">Tickets must be purchased online before departure. The deadline is 24 hours before departure. </Description>
@@ -6618,7 +6539,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Majorstuen kl. 07:47 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -6810,7 +6730,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -6829,7 +6748,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -6847,7 +6765,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Mortensrud T kl. 08:04 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -6949,7 +6866,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -6966,7 +6882,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Øyrane i retning Naustdal ikkje i bruk frå 26.september</Summary>
 					<Description xml:lang="NO">Haldeplass Øyrane i retning Naustdal er ikkje i bruk frå måndag 26. september. Rutesøk er oppdatert med nye avgangstider. </Description>
 					<InfoLinks>
@@ -6998,7 +6913,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Kjelsås kl. 12:56 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -7112,7 +7026,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -7130,7 +7043,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Holdeplass stengt grunnet anleggsarbeid. Publikum på linje 17 henvises til hpl. Heggen vgs., mens publikum på linje 11 henvises til hpl. Harstad sykehus Skarveien.</Summary>
 					<Affects>
 						<StopPoints>
@@ -7158,7 +7070,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Jernbanetorget kl. 08:50 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -7259,7 +7170,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Forseinking pga. vegarbeid</Summary>
 					<Description>Forseinkingar på nokre turar på grunn av vegarbeid og tidvis stengd veg. </Description>
 					<Affects>
@@ -7752,7 +7662,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Passasjerer til Seglvik tas ombord først.</Summary>
 					<Affects>
 						<VehicleJourneys>
@@ -7781,7 +7690,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Linje 395 får ikke betjent Briskeveien</Summary>
 					<Description xml:lang="NO">Dette grunnet en lastebil som har fått stans og sperrer for bussen</Description>
 					<Affects>
@@ -7819,7 +7727,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 20 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 20 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Oslo lufthavn kl. 10:06 i retning Årnes stasjon er ca. 20 minutter forsinket. Forsinkelsen skyldes et illebefinnende eller sykdom om bord. Vi venter på ambulanse.. </Description>
@@ -7847,7 +7754,6 @@
 					<UndefinedReason>02:30:52</UndefinedReason>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Description>Busstopp betjenes ikke ved glatt føre. </Description>
 					<Affects>
 						<StopPoints>
@@ -7881,7 +7787,6 @@
 					<Priority>3</Priority>
 					<ReportType>general</ReportType>
 					<Planned>true</Planned>
-					<Keywords/>
 					<Summary xml:lang="EN">Sørtoget/F5: Bane NOR carries out maintenance work on the section Kristiansand - Gjerstad</Summary>
 					<Summary xml:lang="NO">Sørtoget/F5: Bane NOR utfører vedlikeholdsarbeid på strekningen Kristiansand - Gjerstad</Summary>
 					<Description xml:lang="EN">The stretch will be closed to train traffic on weekdays. Alternative transport is set up between Kristiansand-Gjerstad-Oslo to a somewhat limited extent. See the travel planner for updated information.Travelers from Nelaug at 05:17, 07:16 and 07:58, from Vegårshei at 05:35 and 08:25, from Drangedal at 08:36, from Neslandsvatn at 09:01 and from Gjerstad at 08:57 must book this the transport at our customer center on tel. 61 25 80 00. This must be done no later than 48 hours before departure.</Description>
@@ -14217,7 +14122,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Linje 173, 134, Pukkestadveien stenges f.o.m 26.10.22</Summary>
 					<Description xml:lang="NO">Se Vkt.no for mer info</Description>
 					<InfoLinks>
@@ -14260,7 +14164,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Slemmestad og Hvalstrand</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Slemmestad and Hvalstrand</Summary>
 					<Description xml:lang="NO">Avgangen fra Slemmestad kl. 07:18 er innstilt til Hvalstrand på grunn av en feil på transportmiddelet.</Description>
@@ -14352,7 +14255,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Lang ventetid</Summary>
 					<Description>Ambulansetransport</Description>
 					<Affects>
@@ -14383,7 +14285,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -14402,7 +14303,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -14420,7 +14320,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>FB1 kan ikke betjene stoppestedet Gjelleråsen på grunn av veiarbeider. Nærmeste stoppesteder er Tokerudbekken og Gjelleråstoppen.</Summary>
 					<Affects>
 						<Networks>
@@ -14462,7 +14361,6 @@
 					<UndefinedReason/>
 					<Priority>3</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget står på Oslo S. Dette skyldes at vi venter på personell.</Summary>
 					<Summary xml:lang="EN">The train has come to a standstill on Oslo S. This is because we are waiting for personnel.</Summary>
 					<Description xml:lang="NO">Toget står på Oslo S. Dette skyldes at vi venter på personell.</Description>
@@ -14484,7 +14382,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Omkøyring pga. stengd veg</Summary>
 					<Description>Avgang kl. 08.20 frå Io snuplass må køyre via Vestbygd skule pga. tre som sperrar vegen. Strekninga Erstad - Dale ungdomshus blir ikkje betent. </Description>
 					<Affects>
@@ -14556,7 +14453,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>R10 i kombinasjon med VY710</Summary>
 					<Description xml:lang="NO">En reise i kombinasjon med tog R10 ( Oslo - Lillehammer) og busslinje VY710 må kjøpes på http://www.vy.no</Description>
 					<Description xml:lang="EN">A travel in combination with train R10 ( Oslo - Lillehammer) and bus line VY710 must be purchased at  http://vy.no. </Description>
@@ -14577,7 +14473,6 @@
 					<UndefinedReason>02:30:51</UndefinedReason>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Description>Stoppet er flyttet til krysset Ramnflogveien og Slettvollveien pga veiarbeide i Hellåsveien.</Description>
 					<Affects>
 						<StopPoints>
@@ -14602,7 +14497,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Majorstuen og Årvoll senter</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Majorstuen and Årvoll senter</Summary>
 					<Description xml:lang="NO">Avgangen fra Majorstuen kl. 08:25 er innstilt til Årvoll senter på grunn av en hendelse.</Description>
@@ -14722,7 +14616,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -14741,7 +14634,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -14759,7 +14651,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplass stengd 9. januar - 11. januar</Summary>
 					<Description>Haldeplass &quot;Lindås&quot; er ikkje i bruk i perioden måndag 9. januar - onsdag 11. januar. Dette på grunn av vegarbeid. &lt;br&gt;&lt;br&gt; Alternativ haldeplass er ved snuplass utanfor Lindåshallen.</Description>
 					<Affects>
@@ -14789,7 +14680,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -14808,7 +14698,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -14826,7 +14715,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Ruteendring for linje 300</Summary>
 					<Summary xml:lang="EN">Route change for line 300</Summary>
 					<Description xml:lang="NO">Enkelte avganger på morgen og ettermiddag, mellom Ahus og Oslo bussterminal blir avkortet til Helsfyr</Description>
@@ -14862,7 +14750,6 @@
 					<UndefinedReason/>
 					<Priority>5</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -14881,7 +14768,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -14900,7 +14786,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -14918,7 +14803,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Lysakerlokket kl. 08:19 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -15019,7 +14903,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Skiftesvikvegen stengd kvardagar kl.10.45–13.15</Summary>
 					<Description>Vegen ned til Marikoven er stengd kl. 10.45–13.15 måndag til fredag.Avgang kl. 11.03 frå Kleppestø får avkorta trasé og endar ved haldeplass Skiftesvik.Haldeplassane Marikoven, Marikoven Pøylo og Skiftevikhøyden er då ikkje i bruk.</Description>
 					<Affects>
@@ -15124,7 +15007,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Kjelsås kl. 09:36 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -15237,7 +15119,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Kjelsås kl. 16:16 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -15349,7 +15230,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Ikke betjent i sørgående retning mot skysstasjonen</Summary>
 					<Description xml:lang="NO">Alternativ holdeplass: Ivar Kleives veg</Description>
 					<Advice xml:lang="NO">Bussen kjører ned Hans Aanruds veg til Sigrid Undsets veg.</Advice>
@@ -15394,7 +15274,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -15424,7 +15303,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Arkitekt Rivertz plass og Tjuvholmen</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Arkitekt Rivertz plass and Tjuvholmen</Summary>
 					<Description xml:lang="NO">Avgangen fra Kjelsås stasjon kl. 07:56 er innstilt mellom Arkitekt Rivertz plass og Tjuvholmen på grunn av en feil på transportmiddelet.</Description>
@@ -15498,7 +15376,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Majorstuen kl. 11:02 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -15689,7 +15566,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinkelser </Summary>
 					<Summary xml:lang="EN">Delays</Summary>
 					<Description xml:lang="NO">Det er for tiden større forsinkelser på linje 12, 13 19 på grunn av en driftstans.</Description>
@@ -15730,7 +15606,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Innstilt inntil videre pga. omdisponering av fartøy. Mulig oppstart først 3/1-23. Vi beklager!</Summary>
 					<Affects>
 						<StopPoints>
@@ -15758,7 +15633,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Servicelinjen Landås: Endra trasé inntil vidare</Summary>
 					<Description>Vilhelm Bjerkes vei og Johan Hjorts vei stengd frå 11. juli. Servicelinjen snurpå Sletten snuplass.Endringa gjeld til utbedring av fartsdumper i området er utført.Avstikkaren mellom haldeplassane Sletten snuplass og Johan Hjorts vei (boligblokk i Vilhelm Bjerknes vei) vil ikkje bli betent av servicelinjen inntil vidare. </Description>
 					<Affects>
@@ -15787,7 +15661,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Innstilt Sentrum - Grønnebakkan og Grønnebakkan - Sentrum</Summary>
 					<Affects>
 						<Networks>
@@ -15898,7 +15771,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -15917,7 +15789,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 4 of 8 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -15947,7 +15818,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Grorud T og Bjerke</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Grorud T and Bjerke</Summary>
 					<Description xml:lang="NO">Avgangen fra Grorud T kl. 12:00 er innstilt til Bjerke på grunn av mye trafikk og kø.</Description>
@@ -16022,7 +15892,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -16041,7 +15910,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -16072,7 +15940,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -16090,7 +15957,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 10 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 10 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Myrvoll stasjon kl. 08:25 i retning Filipstadveien er ca. 10 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -16119,7 +15985,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -16137,7 +16002,6 @@
 					<UndefinedReason>02:30:52</UndefinedReason>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Affects>
 						<StopPoints>
 							<AffectedStopPoint>
@@ -16168,7 +16032,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -16187,7 +16050,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -16205,7 +16067,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplass Stanghelle nord stengd frå 9. januar</Summary>
 					<Description>Haldeplass Stanghelle nord er stengd frå måndag 9. januar og i ca. 3-4 veker pga. vegarbeid. Medan vegen er stengd blir alternativ haldeplass Stanghelle sør. </Description>
 					<Affects>
@@ -16339,7 +16200,6 @@
 					<UndefinedReason/>
 					<Priority>3</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget står på Oslo S. Dette skyldes at vi mangler personell i øyeblikket.</Summary>
 					<Summary xml:lang="EN">The train has come to a standstill on Oslo S. This is because we are missing personnel at the moment.</Summary>
 					<Description xml:lang="NO">Toget står på Oslo S. Dette skyldes at vi mangler personell i øyeblikket.</Description>
@@ -16362,7 +16222,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -16380,7 +16239,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Innstilt Sentrum - Grønnebakkan og Grønnebakkan - Sentrum</Summary>
 					<Affects>
 						<Networks>
@@ -16490,7 +16348,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Holdeplass Treskeveien flyttes</Summary>
 					<Summary xml:lang="EN">The bus stop Treskeveien is moved</Summary>
 					<Description xml:lang="NO">Holdeplass Treskeveien flyttes ca 60 meter mot Smedberg.</Description>
@@ -16523,7 +16380,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -16554,7 +16410,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -16573,7 +16428,6 @@
 					<UndefinedReason/>
 					<Priority>5</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -16591,7 +16445,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Majorstuen kl. 12:03 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -16704,7 +16557,6 @@
 					<UndefinedReason>13:28:37</UndefinedReason>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Affects>
 						<StopPoints>
 							<AffectedStopPoint>
@@ -16735,7 +16587,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -16765,7 +16616,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Tåsen senter kl. 07:10 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -16885,7 +16735,6 @@
 					<UndefinedReason/>
 					<Priority>5</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Vennligst ta neste tog fraSkøyen.</Summary>
 					<Summary xml:lang="EN">Please take the next train fromSkøyen.</Summary>
 					<Description xml:lang="NO">Vennligst ta neste tog fraSkøyen.</Description>
@@ -16923,7 +16772,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 25 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 25 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Asker stasjon kl. 08:55 i retning Barlindbekken er ca. 25 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -16951,7 +16799,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Mortensrud T kl. 08:19 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -17052,7 +16899,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Omkøyring 9.-11. januar pga. vegarbeid</Summary>
 					<Description>Espelandsvegen er stengd måndag 9. januar og til kl. 19.00 onsdag 11. januar pga. vegarbeid. Medan vegen er stengd blir det omkøyring via Espehaugen og Fleslandsveien og følgjande haldeplassar blir ikkje brukt: Ådlandsflaten - Ådlandsskiftet - Espeland øst - Myntevik . Ådlandsflaten og Ådlandsskiftet blir betjent av linje 53 som normalt. </Description>
 					<Affects>
@@ -17131,7 +16977,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -17148,7 +16993,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Holdeplassen Randen betjenes ikke av linje 142.</Summary>
 					<Description xml:lang="NO">Reisende henvises til alternative holdeplasser. </Description>
 					<InfoLinks>
@@ -17191,7 +17035,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Stopper ikke på Grønland.</Summary>
 					<Summary xml:lang="EN">Not stopping at Grønland.</Summary>
 					<Description xml:lang="NO">Linje 1, linje 2, linje 3, linje 4 og linje 5 stopper ikke på Grønland</Description>
@@ -17282,7 +17125,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -17300,7 +17142,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Tamburveien kl. 07:48 er innstilt på grunn av en hendelse.</Description>
@@ -17431,7 +17272,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Stoppestedet Dokkveien retning vest er flyttet</Summary>
 					<Summary xml:lang="EN">The stop Dokkveien has been moved</Summary>
 					<Description xml:lang="NO">På grunn av fasadearbeid i Munkedamsveien er stoppestedet Dokkveien utgående flyttet ca. 100 meter i retning vest.</Description>
@@ -17459,7 +17299,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Grorud skole og Skullerud T</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Grorud skole and Skullerud T</Summary>
 					<Description xml:lang="NO">Avgangen fra Grorud T kl. 11:59 er innstilt mellom Grorud skole og Skullerud T på grunn av en feil på transportmiddelet.</Description>
@@ -17590,7 +17429,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Forsinkelser må påregnes pga. vanskelige kjøreforhold.</Summary>
 					<Affects>
 						<Networks>
@@ -17795,7 +17633,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -17814,7 +17651,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -17830,7 +17666,6 @@
 						<EndTime>2024-12-31T00:00:00+01:00</EndTime>
 					</ValidityPeriod>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Kontinuerlig alle hverdager kl 06.00-08.30 og kl 14.30-16.30. Ellers ca hvert 15. minutt. Se ruteinfo. på entur.no eller fredrikstad.kommune.no.</Summary>
 					<Description>Kontinuerlig alle hverdager kl 06.00-08.30 og kl 14.30-16.30. Ellers ca hvert 15. minutt. Se ruteinfo. på entur.no eller fredrikstad.kommune.no.</Description>
 					<Affects>
@@ -17865,7 +17700,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 15 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 15 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Barlindbekken kl. 06:34 i retning Asker stasjon er ca. 15 minutter forsinket. Forsinkelsen skyldes en feil på transportmiddelet.. </Description>
@@ -17893,7 +17727,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Trikken stopper ikke ved Aker Brygge mot Solli plass.</Summary>
 					<Summary xml:lang="EN">Tram does not stop at Aker Brygge towards Solli plass.</Summary>
 					<Description xml:lang="NO">Benytt holdeplass Kontraskjæret (300 meter). </Description>
@@ -17938,7 +17771,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -17957,7 +17789,6 @@
 					<UndefinedReason/>
 					<Priority>2</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget er dessverre innstilt mellom Skøyen og Lysaker. Dette skyldes en teknisk feil på toget vårt.</Summary>
 					<Summary xml:lang="EN">The train is unfortunately cancelled between Skøyen and Lysaker. This is due to a technical error on our train.</Summary>
 					<Description xml:lang="NO">Toget er dessverre innstilt mellom Skøyen og Lysaker. Dette skyldes en teknisk feil på toget vårt.</Description>
@@ -17997,7 +17828,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Linje 173, 134, Pukkestadveien stenges f.o.m 26.10.22</Summary>
 					<Description xml:lang="NO">Se Vkt.no for mer info</Description>
 					<InfoLinks>
@@ -18040,7 +17870,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Lørenskog stasjon og Årrundveien</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Lørenskog stasjon and Årrundveien</Summary>
 					<Description xml:lang="NO">Avgangen fra Lørenskog stasjon kl. 06:59 er innstilt til Årrundveien på grunn av en feil på transportmiddelet.</Description>
@@ -18147,7 +17976,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Simensbråten kl. 07:10 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -18249,7 +18077,6 @@
 					<UndefinedReason/>
 					<Priority>3</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Oppdatering: Toget kjører igjen etter å ha stått mellom Nordagutu og Trykkerud.</Summary>
 					<Summary xml:lang="EN">Update: The train runs again after making a stop between Nordagutu and Trykkerud.</Summary>
 					<Description xml:lang="NO">Oppdatering: Toget kjører igjen etter å ha stått mellom Nordagutu og Trykkerud.</Description>
@@ -18280,7 +18107,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -18298,7 +18124,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Fra 1.nov. vil Ånderkleiva være midlertidig hurtigbåtkai for linje 2. Dette pga. anleggsarbeid på Engenes. Se kart på fylkestrafikk.no/engenes</Summary>
 					<Affects>
 						<StopPoints>
@@ -18326,7 +18151,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Omkøyring 9.-11. januar pga. vegarbeid</Summary>
 					<Description>Espelandsvegen er stengd måndag 9. januar og til kl. 19.00 onsdag 11. januar pga. vegarbeid. Medan vegen er stengd blir det omkøyring via Espehaugen og Fleslandsveien og følgjande haldeplassar blir ikkje brukt: Ådlandsflaten - Ådlandsskiftet - Espeland øst - Myntevik . Ådlandsflaten og Ådlandsskiftet blir betjent av linje 53 som normalt. </Description>
 					<Affects>
@@ -18404,7 +18228,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Linje 395 og 396 kjører som normalt igjen.</Summary>
 					<Description xml:lang="NO">Omkjøringen etter raset ved Li og Nitelva i 2019 stopper, og linjene 395 og 396 kan begynne å kjøre som normalt igjen fra 01.01.2023. </Description>
 					<Affects>
@@ -18437,7 +18260,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -18454,7 +18276,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Ubetjent grunnet omkjøring når Ny Flisa bru er stengt</Summary>
 					<Description xml:lang="NO">Nærmeste holdeplass er Flisa busstasjon</Description>
 					<InfoLinks>
@@ -18492,7 +18313,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Majorstuen kl. 17:03 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -18605,7 +18425,6 @@
 					<UndefinedReason>02:28:37</UndefinedReason>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Description>Busstopp betjenes ikke ved glatt føre. </Description>
 					<Affects>
 						<StopPoints>
@@ -18637,7 +18456,6 @@
 					<UndefinedReason/>
 					<Priority>2</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget er dessverre innstilt mellom Stabekk og Skøyen. Dette skyldes at vi mangler togsett.</Summary>
 					<Summary xml:lang="EN">The train is unfortunately cancelled between Stabekk and Skøyen. This is because we are missing a set of coaches.</Summary>
 					<Description xml:lang="NO">Toget er dessverre innstilt mellom Stabekk og Skøyen. Dette skyldes at vi mangler togsett.</Description>
@@ -18683,7 +18501,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Driftsstans Dronningens gate mot Kjelsås og Ljabru.</Summary>
 					<Summary xml:lang="EN">Stopped operation at Dronningens gate towards Kjelsås and Ljabru.</Summary>
 					<Description xml:lang="NO">Trikk 12, trikk 13 og trikk 19 har for øyeblikket en stans ved Droningensgate. Dette skyldes skade på trikk. Omkjøring via Stortorvet og Jernbanetorget mot Ljabru og Kjelsås. Holdeplassen Dronningens gate mot sentrum ikke betjent.</Description>
@@ -18725,7 +18542,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -18744,7 +18560,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -18762,7 +18577,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 12 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 12 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Oslo bussterminal kl. 08:41 i retning Blystadlia er ca. 12 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -18791,7 +18605,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -18809,7 +18622,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplass stengd 9. januar - 11. januar</Summary>
 					<Description>Haldeplass &quot;Lindås&quot; er ikkje i bruk i perioden måndag 9. januar - onsdag 11. januar. Dette på grunn av vegarbeid. &lt;br&gt;&lt;br&gt; Alternativ haldeplass er ved snuplass utanfor Lindåshallen.</Description>
 					<Affects>
@@ -18838,7 +18650,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Innstilt strekning.</Summary>
 					<Summary xml:lang="EN">Cancellation</Summary>
 					<Description xml:lang="NO">Linje 4 er innstilt mellom Stortinget og Løren stasjon. Banen fra Bergkrystallen snur ved Stortinget og kjører til Vestli via Carl Berner. Fra Vestli kjører banen via Carl Berner til Stortinget og tilbake til Bergkrystallen.</Description>
@@ -18906,7 +18717,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -18925,7 +18735,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -18943,7 +18752,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Asker stasjon kl. 08:07 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -19014,7 +18822,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Majorstuen kl. 11:02 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -19206,7 +19013,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Vi kjører med de bakerste vognene avstengt mellom Asker og Oslo S. Vennligst bruk fremre togsett.</Summary>
 					<Summary xml:lang="EN">We are operating with the rear coaches closed off between Asker and Oslo S. Please use the front coaches. </Summary>
 					<Description xml:lang="NO">Vi kjører med de bakerste vognene avstengt mellom Asker og Oslo S. Vennligst bruk fremre togsett.</Description>
@@ -19268,7 +19074,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -19286,7 +19091,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Simensbråten og Kværner</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Simensbråten and Kværner</Summary>
 					<Description xml:lang="NO">Avgangen fra Simensbråten kl. 06:30 er innstilt til Kværner på grunn av en feil på transportmiddelet.</Description>
@@ -19339,7 +19143,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Holdeplassen Blakkens vei er flyttet.</Summary>
 					<Summary xml:lang="EN">Busstop Blakkens vei moved </Summary>
 					<Description xml:lang="NO">Holdeplassen Blakkens vei retning Mortensrud er flyttet ca. 80 meter tilbake.</Description>
@@ -19403,7 +19206,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Servicelinjen Landås: Endra trasé inntil vidare</Summary>
 					<Description>Vilhelm Bjerkes vei og Johan Hjorts vei er stengd. Servicelinjen snurpå Sletten snuplass.Endringa gjeld til utbedring av fartsdumper i området er utført.Avstikkaren mellom haldeplassane Sletten snuplass og Johan Hjorts vei (boligblokk i Vilhelm Bjerknes vei) vil ikkje bli betent av servicelinjen inntil vidare. </Description>
 					<Affects>
@@ -19432,7 +19234,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Tangenåsen retning Nesoddtangen er flyttet</Summary>
 					<Summary xml:lang="EN">Tangenåsen direction Nesoddtangen has been moved</Summary>
 					<Description xml:lang="NO">Tangeåsen retning Nesoddtangen er flyttet 80 meter bakoverinntil videre pga. veiarbeid på ordinær holdeplass. </Description>
@@ -19497,7 +19298,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -19527,7 +19327,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Travparken/Dyreparken</Summary>
 					<Description xml:lang="NO">VY190 i retning Oslo betjener holdeplassen Travparken (ved Scandic hotell).</Description>
 					<Description xml:lang="EN">VY190 towards Oslo serves the bus stop Travparken ( by Scandic hotel).</Description>
@@ -19572,7 +19371,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 4 of 8 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -19603,7 +19401,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -19621,7 +19418,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Tjuvholmen kl. 07:18 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -19740,7 +19536,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen kjøres med buss</Summary>
 					<Summary xml:lang="EN">Bus replacement service</Summary>
 					<Description xml:lang="NO">Avgang fra Majorstuen og Kjelsås kl. 06:25, 07:16, 08:03, 08:56, 09:43, 10:36, 11:23, 12:16, 13:03, 13:56, 14:43, 15:36, 16:23, 17:16 og 18:03 blir kjørt med buss. Vær oppmerksom på at flere holdeplasser betjenes fra andre plattformer eller ikke betjenes i det hele tatt.</Description>
@@ -19814,7 +19609,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Huk kl. 06:17 er innstilt på grunn av en hendelse.</Description>
@@ -19930,7 +19724,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 20 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 20 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Barlindbekken kl. 09:04 i retning Asker stasjon er ca. 20 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -19959,7 +19752,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -19989,7 +19781,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Kjelsås stasjon kl. 07:49 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -20081,7 +19872,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Majorstuen kl. 08:17 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -20273,7 +20063,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -20303,7 +20092,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Briskeveien og Briskeveien</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Briskeveien and Briskeveien</Summary>
 					<Description xml:lang="NO">Avgangen fra Nittedal stasjon kl. 10:44 er innstilt mellom Briskeveien og Briskeveien på grunn av et havarert kjøretøy, som skaper kø.</Description>
@@ -20362,7 +20150,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Jernbanetorget kl. 09:05 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -20462,7 +20249,6 @@
 					</ValidityPeriod>
 					<UndefinedReason/>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Holdeplassen er stengt / Bus stop is closed</Summary>
 					<Description>Holdeplassen er stengt / Bus stop is closed</Description>
 					<Affects>
@@ -20490,7 +20276,6 @@
 					<UndefinedReason/>
 					<Priority>3</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget står mellom Nordagutu og Trykkerud. Dette skyldes en teknisk feil på toget vårt.</Summary>
 					<Summary xml:lang="EN">The train has come to a standstill between Nordagutu and Trykkerud. This is due to a technical error on our train.</Summary>
 					<Description xml:lang="NO">Toget står mellom Nordagutu og Trykkerud. Dette skyldes en teknisk feil på toget vårt.</Description>
@@ -20511,7 +20296,6 @@
 					</ValidityPeriod>
 					<UndefinedReason/>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Linje 86 betjener ikke Ranheim fabrikker E6 og Vikelvveien.</Summary>
 					<Description>Linje 86 betjener ikke Ranheim fabrikker E6 og Vikelvveien.</Description>
 					<Affects>
@@ -20539,7 +20323,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Stoppested Rolvsrud blir ikke betjent</Summary>
 					<Summary xml:lang="EN">Bus stop Rolvsrud is not served</Summary>
 					<Description xml:lang="NO">Stoppested Rolvsrud i Skåreråsen blir ikke betjent i perioden 9 - 15. januar. Nærmeste stoppested er Skåreråsen.</Description>
@@ -20572,7 +20355,6 @@
 					<UndefinedReason/>
 					<Priority>2</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget er dessverre innstilt. Dette skyldes at vi mangler togsett.</Summary>
 					<Summary xml:lang="EN">The train is unfortunately cancelled. This is because we are missing a set of coaches.</Summary>
 					<Description xml:lang="NO">Toget er dessverre innstilt. Dette skyldes at vi mangler togsett.</Description>
@@ -20603,7 +20385,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -20620,7 +20401,6 @@
 					</ValidityPeriod>
 					<UndefinedReason/>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Svebergkrysset - Holdeplassen er midlertidig flyttet / Bus stop is temporarily moved</Summary>
 					<Description>Svebergkrysset - Holdeplassen er midlertidig flyttet / Bus stop is temporarily moved</Description>
 					<Affects>
@@ -20647,7 +20427,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Endringer på holdeplassene Skuronnveien, Treskeveien og Alléen</Summary>
 					<Summary xml:lang="EN">Changes at the bus stops Skuronnveien, Treskeveien and Alléen</Summary>
 					<Description xml:lang="NO">Skuronnveien flyttes ca 50 meter mot Manglerud skole. Treskeveien flyttes ca 60 meter mot Smedberg. Alléen legges ned.</Description>
@@ -20683,7 +20462,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -20701,7 +20479,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Kjelsås kl. 11:16 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -20814,7 +20591,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Samarbetspartner</Summary>
 					<Description xml:lang="SV">Vänligen observera att denna avgång körs av en samarbetspartner till Vy Bus4You och med en buss av annan typ än ordinarie Bus4You. </Description>
 					<Affects>
@@ -20855,7 +20631,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Innstilling</Summary>
 					<Summary xml:lang="EN">Cancellation</Summary>
 					<Description xml:lang="NO">Linje 5 betjener ikke holdeplassene Holstein Kringsjå og Sognsvann. Dette gjelder begge retninger.</Description>
@@ -20903,7 +20678,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -20922,7 +20696,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -20940,7 +20713,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Kjelsås stasjon kl. 07:04 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -21031,7 +20803,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Grunnet ras er veien stengt ved Røysheim</Summary>
 					<Description xml:lang="NO">Bussen kjører kun mellom Lom og Røysheim da det ikke finnes omkjøringsmuligheter</Description>
 					<InfoLinks>
@@ -21065,7 +20836,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Endret rutetid på morgenen.</Summary>
 					<Description xml:lang="NO">For å sørge for at bussen ikke komme for sent frem til Bjørkelangen går bussen 5 minutter tidligere. </Description>
 					<Affects>
@@ -21095,7 +20865,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører uten Komfort i det fremre togsettet.</Summary>
 					<Summary xml:lang="EN">The train is running without 1st class car in the front train set.</Summary>
 					<Description xml:lang="NO">Toget kjører uten Komfort i det fremre togsettet.</Description>
@@ -21125,7 +20894,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Omkjøring</Summary>
 					<Summary xml:lang="EN">Detour</Summary>
 					<Description xml:lang="NO">Linje 51 snur på Hammeren inntil videre grunnet meget glatte veier og utfordrende føreforhold. </Description>
@@ -21204,7 +20972,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>E39 Bømlafjordtunnelen stengd inntil vidare</Summary>
 					<Description>Bømlafjordtunnelen, mellom Føyno og Ulveraker, er stengd inntil vidare. Dette kan medføre forseinkingar på linje 700 og korrespondanse med linje 620 på Føyno.</Description>
 					<Affects>
@@ -21749,7 +21516,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -21768,7 +21534,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører uten Komfort i det fremre togsettet.</Summary>
 					<Summary xml:lang="EN">The train is running without 1st class car in the front train set.</Summary>
 					<Description xml:lang="NO">Toget kjører uten Komfort i det fremre togsettet.</Description>
@@ -21798,7 +21563,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 22 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 22 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Simensbråten kl. 06:30 i retning Tåsen senter er ca. 22 minutter forsinket. Forsinkelsen skyldes en feil på transportmiddelet.. </Description>
@@ -21827,7 +21591,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -21845,7 +21608,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Kjelsås kl. 17:56 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -21959,7 +21721,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -21977,7 +21738,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Bussen stopper på hovedveien!</Summary>
 					<Description xml:lang="NO">Av- og påstigning på Farriseidet skjer på busslommene på hovedveien til/fra Porsgrunn (Skyveien). Fra pendlerparkeringen følger man gangstien.</Description>
 					<Description xml:lang="EN">Embarkment and disembarkment at the bus pockets on the main road from Porsgrunn ( Skyveien). From the commuter car park: follow the footpath. </Description>
@@ -22024,7 +21784,6 @@
 					<UndefinedReason/>
 					<Priority>5</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjørte forsinket fra Drammen. </Summary>
 					<Summary xml:lang="EN">The train ran delayed from Drammen. </Summary>
 					<Description xml:lang="NO">Toget kjørte forsinket fra Drammen. </Description>
@@ -22063,7 +21822,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -22081,7 +21839,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 12 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 12 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Bekkestua bussterminal kl. 09:02 i retning Skøyen er ca. 12 minutter forsinket. Forsinkelsen skyldes en feil på transportmiddelet.. </Description>
@@ -22109,7 +21866,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Økern T kl. 07:28 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -22228,7 +21984,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Fornebu vest kl. 06:38 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -22345,7 +22100,6 @@
 					<UndefinedReason/>
 					<Priority>3</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Oppdatering: Toget kjører igjen etter å ha stått på Kråkstad.</Summary>
 					<Summary xml:lang="EN">Update: The train runs again after making a stop on Kråkstad.</Summary>
 					<Description xml:lang="NO">Oppdatering: Toget kjører igjen etter å ha stått på Kråkstad.</Description>
@@ -22384,7 +22138,6 @@
 					<UndefinedReason/>
 					<Priority>3</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget står på Oslo S. Dette skyldes at vi mangler personell i øyeblikket.</Summary>
 					<Summary xml:lang="EN">The train has come to a standstill on Oslo S. This is because we are missing personnel at the moment.</Summary>
 					<Description xml:lang="NO">Toget står på Oslo S. Dette skyldes at vi mangler personell i øyeblikket.</Description>
@@ -22407,7 +22160,6 @@
 					<UndefinedReason/>
 					<Priority>3</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="EN">Update: The train runs again after making a stop on Oslo S.</Summary>
 					<Summary xml:lang="NO">Oppdatering: Toget kjører igjen etter å ha stått på Oslo S.</Summary>
 					<Description xml:lang="EN">Update: The train runs again after making a stop on Oslo S.</Description>
@@ -22498,7 +22250,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Brynseng T kl. 08:04 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -22599,7 +22350,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Forseinking pga. stengd veg</Summary>
 					<Description>Avgang kl. 13.03 frå Kleppestø terminal til Marikoven, og avgang kl. 13.38 frå Marikoven til Kleppestø terminal er forseinka. Vegarbeid i Skiftesvikvegen og opning av vegen kl. 13.15 er utsatt.</Description>
 					<Affects>
@@ -22704,7 +22454,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Endrede rutetider</Summary>
 					<Description xml:lang="NO">Enkelte avganger på ettermiddagen er fjernet grunnet få reisende. Se ruter.no for oppdatert avgangsoversikt. </Description>
 					<Affects>
@@ -22734,7 +22483,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører uten Komfort i det bakre togsettet.</Summary>
 					<Summary xml:lang="EN">The train is running without 1st class car in the rear train set.</Summary>
 					<Description xml:lang="NO">Toget kjører uten Komfort i det bakre togsettet.</Description>
@@ -22765,7 +22513,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -22783,7 +22530,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Holdeplass stengt pga. veiarbeid. Midlertidig holdeplass Båtsmannvegen.</Summary>
 					<Affects>
 						<Networks>
@@ -22828,7 +22574,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Description xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Description>
@@ -22859,7 +22604,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -22890,7 +22634,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -22908,7 +22651,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Holdeplass Skuronnveien flyttes</Summary>
 					<Summary xml:lang="EN">The bus stop Skuronnveien is moved</Summary>
 					<Description xml:lang="NO">Holdeplass Skuronnveien flyttes ca 50 meter mot Manglerud skole.</Description>
@@ -22940,7 +22682,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen kjøres med buss</Summary>
 					<Summary xml:lang="EN">Bus replacement service</Summary>
 					<Description xml:lang="NO">Avgang fra Kjelsås og Majorstuen kl. 06:46, 07:33, 08:26, 09:13, 10:06, 10:53, 11:46, 12:33, 13:26, 14:13, 15:06, 15:53, 16:46, 17:33 og 18:26 blir kjørt med buss. Vær oppmerksom på at flere holdeplasser betjenes fra andre plattformer eller ikke betjenes i det hele tatt.</Description>
@@ -23014,7 +22755,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 8 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 8 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Bekkestua bussterminal kl. 08:47 i retning Skøyen er ca. 8 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -23042,7 +22782,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Endra trasé i Haugesund</Summary>
 					<Description>Haugesund sjukehus blir ikkje betent på grunn av langvarig stenging av Storasundgata. Omkøyring via Salhusvegen–Haraldsgata–Litlasundgata. Endringa gjeld frå 29. april 2022 og inntil vidare.</Description>
 					<Affects>
@@ -23091,7 +22830,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 4 of 8 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -23120,7 +22858,6 @@
 					</ValidityPeriod>
 					<UndefinedReason/>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Svebergkrysset - Holdeplassen er midlertidig flyttet / Bus stop is temporarily moved</Summary>
 					<Description>Svebergkrysset - Holdeplassen er midlertidig flyttet / Bus stop is temporarily moved</Description>
 					<Affects>
@@ -23147,7 +22884,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Endret bruk av platform ved Brynseng</Summary>
 					<Summary xml:lang="EN">Change of platform at Brynseng</Summary>
 					<Description xml:lang="NO">Alle avganger retning øst fra spor 1. Alle avganger retning sentrum kjøres fra spor 2.</Description>
@@ -23225,7 +22961,6 @@
 						<EndTime>2024-12-01T08:32:00+01:00</EndTime>
 					</ValidityPeriod>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Ruteinfo: se entur.no eller fredrikstad.kommune.no.</Summary>
 					<Description>Ruteinfo: se entur.no eller fredrikstad.kommune.no.</Description>
 					<Affects>
@@ -23272,7 +23007,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Majorstuen kl. 10:23 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -23385,7 +23119,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Tokerudbekken kl. 10:41 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -23555,7 +23288,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Avgang kl. 06.35 frå Tittelsnes forseinka</Summary>
 					<Description>Avgang kl. 06.35 frå Tittelsnes er svært forseinka pga. teknisk problem med buss. Vi beklagar ulempene. Det er mogleg avgangen blir innstilt.</Description>
 					<Affects>
@@ -23809,7 +23541,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -23828,7 +23559,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -23846,7 +23576,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Innstilt mellom Mundheim og Oma pga. steinras</Summary>
 					<Description>Strekninga mellom Mundheim og Oma er innstilt inntil vidare pga. steinras. Vurdering av vegen fredag ettermiddag 23. desember. </Description>
 					<Affects>
@@ -24225,7 +23954,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -24244,7 +23972,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 4 of 8 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -24266,7 +23993,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Nordby skole og Gjeddevannsveien</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Nordby skole and Gjeddevannsveien</Summary>
 					<Description xml:lang="NO">Avgangen fra Lillestrøm bussterminal kl. 07:40 er innstilt mellom Nordby skole og Gjeddevannsveien på grunn av en feil på transportmiddelet.</Description>
@@ -24341,7 +24067,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -24359,7 +24084,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplass Stanghelle nord stengd frå 9. januar</Summary>
 					<Description>Haldeplass Stanghelle nord er stengd frå måndag 9. januar og i ca. 3-4 veker pga. vegarbeid. Medan vegen er stengd blir alternativ haldeplass Stanghelle sør. </Description>
 					<Affects>
@@ -24492,7 +24216,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Mortensrud T kl. 07:41 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -24593,7 +24316,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Endrede rutetider</Summary>
 					<Description xml:lang="NO">Enkelte avganger har fått justerte rutetider. Se oppdaterte avgangstider på ruter.no eller i applikasjon.</Description>
 					<Affects>
@@ -24631,7 +24353,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Nittedal stasjon og Kjul</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Nittedal stasjon and Kjul</Summary>
 					<Description xml:lang="NO">Avgangen fra Nittedal stasjon kl. 11:44 er innstilt til Kjul på grunn av et havarert kjøretøy, som skaper kø.</Description>
@@ -24696,7 +24417,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Holdeplassen Åbol sag betjenes ikke pga. veiarbeid. Benytt holdeplassen Åbol Landhandel i perioden. </Summary>
 					<InfoLinks>
 						<InfoLink>
@@ -24726,7 +24446,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Stopper ikke på Smedstua</Summary>
 					<Summary xml:lang="EN">Not stopping at Smedstua</Summary>
 					<Description xml:lang="NO">Bussene 64B, 65, 67, 345, 5N og flybussen stopper ikke på Smedstua grunnet oppgradering av holdeplassen. </Description>
@@ -24834,7 +24553,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -24852,7 +24570,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Jernbanetorget kl. 08:27 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -24953,7 +24670,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Gjerdrum meieri og Nitteberg</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Gjerdrum meieri and Nitteberg</Summary>
 					<Description xml:lang="NO">Avgangen fra Kløfta stasjon kl. 05:39 er innstilt mellom Gjerdrum meieri og Nitteberg på grunn av mye snø, glatt føre og vanskelige kjøreforhold.</Description>
@@ -25021,7 +24737,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplass Bakketoppen flytta </Summary>
 					<Description>Haldeplass Bakketoppen, i retning mot Støbotn blir flytta ca. 40 m. i retning mot Støbotn fram til til stutten av desember.</Description>
 					<Affects>
@@ -25076,7 +24791,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Industriveien og Industriveien</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Industriveien and Industriveien</Summary>
 					<Description xml:lang="NO">Avgangen fra Nittedal stasjon kl. 09:44 er innstilt mellom Industriveien og Industriveien på grunn av et havarert kjøretøy, som skaper kø.</Description>
@@ -25130,7 +24844,6 @@
 					<UndefinedReason/>
 					<Priority>3</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="EN">Update: The train runs again after making a stop on Oslo S.</Summary>
 					<Summary xml:lang="NO">Oppdatering: Toget kjører igjen etter å ha stått på Oslo S.</Summary>
 					<Description xml:lang="EN">Update: The train runs again after making a stop on Oslo S.</Description>
@@ -25221,7 +24934,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Innstilling</Summary>
 					<Summary xml:lang="EN">Cancellation</Summary>
 					<Description xml:lang="NO">Linje 25 har omkjøring. Betjener ikke holdeplassene Blinder VGS -Korsvollbakken.</Description>
@@ -25280,7 +24992,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Filipstadveien, info :</Summary>
 					<Description xml:lang="NO">Vy express : Påstigning ved Color Line er i Filipstadveien like etter første rundkjøring på vei ut av terminalområdet. Avstigning skjer vanligvis på busslomme ute på E18, og trappetårn (blått) som går over til fergeterminalen benyttes for de som skal til Color Line. (For de som skal til Frogner, benyttes trappetårn over hovedveien (E18)).</Description>
 					<Description xml:lang="EN">Vy express: Boarding the bus is in Filipstadveien just after the first roundabout on the way out of the terminal area. Disembarking usually takes place at the bus stop on the E18, and stair towers (blue) that go over to the ferry terminal are used for those going to Color Line. (For those going to Frogner, use the stair tower over the main road (E18)).  </Description>
@@ -25312,7 +25023,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Ny plattform fra 2. januar</Summary>
 					<Description xml:lang="NO">Fra og med 2. januar 2023 benytter VY6 i retning Oslo plattform 9 på Fredrikstad bussterminal.</Description>
 					<Affects>
@@ -25359,7 +25069,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Skar kl. 10:17 er innstilt på grunn av underkjølt regn, glatt føre og vanskelige kjøreforhold.</Description>
@@ -25457,7 +25166,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Radiumhospitalet kl. 07:15 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -25558,7 +25266,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Simensbråten kl. 07:10 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -25677,7 +25384,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Lang ventetid</Summary>
 					<Description>Ambulansetransport</Description>
 					<Affects>
@@ -25708,7 +25414,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -25726,7 +25431,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Lang ventetid</Summary>
 					<Description>Ambulansetransport</Description>
 					<Affects>
@@ -25756,7 +25460,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Briskeveien og Briskeveien</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Briskeveien and Briskeveien</Summary>
 					<Description xml:lang="NO">Avgangen fra Tokerudbekken kl. 11:41 er innstilt mellom Briskeveien og Briskeveien på grunn av et havarert kjøretøy, som skaper kø.</Description>
@@ -25815,7 +25518,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Grorud T kl. 07:36 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -25973,7 +25675,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplass stengd 9. januar - 11. januar</Summary>
 					<Description>Haldeplass &quot;Lindås&quot; er ikkje i bruk i perioden måndag 9. januar - onsdag 11. januar. Dette på grunn av vegarbeid. &lt;br&gt;&lt;br&gt; Alternativ haldeplass er ved snuplass utanfor Lindåshallen.</Description>
 					<Affects>
@@ -26003,7 +25704,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -26021,7 +25721,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Holdeplass Sinsenveien østgående er flyttet</Summary>
 					<Summary xml:lang="EN">Stop Sinsenveien eastbound is moved</Summary>
 					<Description xml:lang="NO">Fra 12 mai: Holdeplass Sinsenveien retning øst er flyttet ca. 150 meter tilbake. Avviket er planlagt å vare i ca. 2 år.</Description>
@@ -26077,7 +25776,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Endehpl. endres til Borkenes (rådhuset) fom. 9.1. grunnet anleggsarbeid.</Summary>
 					<Affects>
 						<VehicleJourneys>
@@ -26106,7 +25804,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Majorstuen kl. 18:43 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -26219,7 +25916,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Heggeli og Økern T</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Heggeli and Økern T</Summary>
 					<Description xml:lang="NO">Avgangen fra Fornebu vest kl. 08:53 er innstilt mellom Heggeli og Økern T på grunn av en feil på transportmiddelet.</Description>
@@ -26308,7 +26004,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Omkjøring</Summary>
 					<Summary xml:lang="EN">Diversion</Summary>
 					<Description xml:lang="NO">Buss 46 retning Majorstuen har en omkjøring mellom Holmenhavna og Tråkka.</Description>
@@ -26361,7 +26056,6 @@
 					<UndefinedReason>02:29:01</UndefinedReason>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Affects>
 						<StopPoints>
 							<AffectedStopPoint>
@@ -26392,7 +26086,6 @@
 					<UndefinedReason/>
 					<Priority>5</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="EN">Please take the next train.</Summary>
 					<Summary xml:lang="NO">Vennligst ta neste tog.</Summary>
 					<Description xml:lang="EN">Please take the next train.</Description>
@@ -26474,7 +26167,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Isruter fra 15. desember. </Summary>
 					<Advice xml:lang="NO">Se fjordbat.no for mer info</Advice>
 					<InfoLinks>
@@ -26508,7 +26200,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Busstoppet er flyttet.</Summary>
 					<Summary xml:lang="EN">Bus stop is moved.</Summary>
 					<Description xml:lang="NO">Bussen stopper ikke på plattform B12. Holdeplassen er flyttet cirka 180m fremover utenfor Skatt Øst (Schweigaards gate 17).</Description>
@@ -26600,7 +26291,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Benytt hpl. Seljestadbukta.</Summary>
 					<Affects>
 						<StopPoints>
@@ -26625,7 +26315,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Nils Ericson Terminal natt 675 676</Summary>
 					<Description xml:lang="SV"> När terminalbyggnaden är stängd (nattetid) avgår våra bussar från gate 20.</Description>
 					<Affects>
@@ -26665,7 +26354,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -26681,7 +26369,6 @@
 						<EndTime>2024-12-31T00:00:00+01:00</EndTime>
 					</ValidityPeriod>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Kontinuerlig alle hverdager kl 06.00-08.30 og kl 14.30-16.30. Ellers ca hvert 15. minutt. Se ruteinfo. på entur.no eller fredrikstad.kommune.no.</Summary>
 					<Description>Kontinuerlig alle hverdager kl 06.00-08.30 og kl 14.30-16.30. Ellers ca hvert 15. minutt. Se ruteinfo. på entur.no eller fredrikstad.kommune.no.</Description>
 					<Affects>
@@ -26712,7 +26399,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 19 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 19 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Fornebu vest kl. 08:25 i retning Bekkestua bussterminal er ca. 19 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -26740,7 +26426,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Billett må kjøpes på forhånd! (bestillingsstopp) Vy123</Summary>
 					<Description xml:lang="NO">Billett må kjøpes på nett eller mobil senest 15 minutter før påstigning for at bussen skal kjøre innom holdeplassen. (Gjelder ikke fra Oslo bussterminal og Elverum skysstasjon). </Description>
 					<Description xml:lang="EN">Tickets must be purchased online or from mobile no later than 15 minutes before boarding for the bus to stop at the stop. (Does not apply from Oslo bus terminal and Elverum skysstasjon). </Description>
@@ -26896,7 +26581,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Årvoll senter kl. 05:21 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -27004,7 +26688,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -27022,7 +26705,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen kjøres med buss</Summary>
 					<Summary xml:lang="EN">Bus replacement service</Summary>
 					<Description xml:lang="NO">Avgang fra Kjelsås og Majorstuen kl. 07:06, 07:53, 08:46, 09:33, 10:26, 11:13, 12:06, 12:53, 13:46, 14:33, 15:26, 16:13, 17:06, 17:53 og 18:46 blir kjørt med buss. Vær oppmerksom på at flere holdeplasser betjenes fra andre plattformer eller ikke betjenes i det hele tatt.</Description>
@@ -27095,7 +26777,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Holdeplassene er midlertidig stengt</Summary>
 					<Description xml:lang="NO">For alternative holdeplasser se nærmere informasjon</Description>
 					<InfoLinks>
@@ -27136,7 +26817,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinkelser</Summary>
 					<Summary xml:lang="EN">Delays. </Summary>
 					<Description xml:lang="NO">Flere avganger er dessverre forsinket på grunn av underkjølt regn, glatt føre og vanskelige kjøreforhold ved Siksakveien. Det er nå åpent igjen, men flere avganger er forsinket i rute. </Description>
@@ -27170,7 +26850,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="EN">We are operating with the rear coaches closed off between Asker and Oslo S. Please use the front coaches. </Summary>
 					<Summary xml:lang="NO">Vi kjører med de bakerste vognene avstengt mellom Asker og Oslo S. Vennligst bruk fremre togsett.</Summary>
 					<Description xml:lang="EN">We are operating with the rear coaches closed off between Asker and Oslo S. Please use the front coaches. </Description>
@@ -27272,7 +26951,6 @@
 					<UndefinedReason/>
 					<Priority>4</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget stopper ekstra påTøyen-Snippen-Movatn-Åneby-Varingskollen-Hakadal..</Summary>
 					<Summary xml:lang="EN">The train will make an extra stop at Tøyen-Snippen-Movatn-Åneby-Varingskollen-Hakadal..</Summary>
 					<Description xml:lang="NO">Toget stopper ekstra påTøyen-Snippen-Movatn-Åneby-Varingskollen-Hakadal..</Description>
@@ -27302,7 +26980,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Viddalen innstilt frå kl. 20.00</Summary>
 					<Description>Morvikvegen blir stengd for gjennomkøyring mellom Bryggjedalen og Viddalen frå kl. 20.00 tysdag 10. januar til kl. 05.30 neste dag. Linje 30 vil bruke haldeplass Bryggjedalen som start- og endehaldeplass medan vegen er stengd.</Description>
 					<Affects>
@@ -27401,7 +27078,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 12 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 12 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Helsfyr kl. 06:42 i retning Nydalen T er ca. 12 minutter forsinket. Forsinkelsen skyldes en feil på transportmiddelet.. </Description>
@@ -27429,7 +27105,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Rabatt på Markabussen</Summary>
 					<Description xml:lang="NO">Som medlem i Skiforeningen får du halv pris på Markabussen. Kampanjekoden for medlemmer registreres senere i kjøpsløpet. </Description>
 					<Description xml:lang="EN">As a member of the Ski Association, you get half price on the Marka bus. The promotional code for members is registered later in the purchase process.</Description>
@@ -27466,7 +27141,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -27484,7 +27158,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Avgang kl. 06.48 frå Alversund innstilt</Summary>
 					<Description>Avgang kl. 06.48 frå Alversund skule (kl. 07.00 frå Knarvik terminal) er dessverre innstilt. Vi beklagar ulempene.</Description>
 					<Affects>
@@ -27591,7 +27264,6 @@
 						<EndTime>2024-12-01T00:00:00+01:00</EndTime>
 					</ValidityPeriod>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Kontinuerlig alle hverdager kl 06.30-08.30 og kl 14.30-17.00. Ellers ca hvert 15. minutt eller etter behov.</Summary>
 					<Description>Kontinuerlig alle hverdager kl 06.30-08.30 og kl 14.30-17.00. Ellers ca hvert 15. minutt eller etter behov.</Description>
 					<Affects>
@@ -27627,7 +27299,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 4 of 8 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -27657,7 +27328,6 @@
 					<UndefinedReason>13:28:37</UndefinedReason>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Description>Busstopp betjenes ikke ved glatt føre. </Description>
 					<Affects>
 						<StopPoints>
@@ -27688,7 +27358,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Dunserud</Summary>
 					<Description xml:lang="NO">For at bussen skal kjøre innom stoppet, må stoppknapp på stoppet brukes før bussen kommer.</Description>
 					<Description xml:lang="EN">For the bus to serve the bus stop, the button on the stop must be used before the bus drives by.</Description>
@@ -27732,7 +27401,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Passasjerer til Seglvik tas ombord først.</Summary>
 					<Affects>
 						<VehicleJourneys>
@@ -27762,7 +27430,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -27793,7 +27460,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -27811,7 +27477,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Innstilt</Summary>
 					<Description>værforhold</Description>
 					<Affects>
@@ -27841,7 +27506,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Omkjøring</Summary>
 					<Summary xml:lang="EN">Omkjøring</Summary>
 					<Description xml:lang="NO">Linje 430 har omkjøring grunnet et havarert kjøretøy</Description>
@@ -27884,7 +27548,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Billett må kjøpes på forhånd</Summary>
 					<Description xml:lang="NO">Skal du reise fra ESPA E6 må billetten kjøpes på nett eller mobil senest 15 minutter før påstigning for at bussen skal kjøre innom holdeplassen. </Description>
 					<Description xml:lang="EN">If you are traveling from Espa E6 the ticket must be purchased online or on mobile at least 15 minutes before boarding in order for the bus to arrive at this bus stop.</Description>
@@ -27931,7 +27594,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -27960,7 +27622,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO"/>
 					<Affects>
 						<StopPoints>
@@ -27992,7 +27653,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -28010,7 +27670,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinkelser</Summary>
 					<Summary xml:lang="EN">Delays</Summary>
 					<Description xml:lang="NO">Flere avganger er dessverre forsinket opp til ca. 15 minutter på grunn av en feil på transportmiddelet.</Description>
@@ -28047,7 +27706,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -28065,7 +27723,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Årvoll senter kl. 05:21 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -28172,7 +27829,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Ferge</Summary>
 					<Description xml:lang="NO">Bussen vil vente på ferge fra Isane med ankomst 21:55. </Description>
 					<Description xml:lang="EN">The bus will wait for the ferry from Isane with arrival time at 21:55.</Description>
@@ -28214,7 +27870,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -28233,7 +27888,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -28251,7 +27905,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Togbuss Gol - Moen bru</Summary>
 					<Description xml:lang="NO">Moen bru trafikeres kun av Togbussen Gol-Hemsedal.</Description>
 					<Description xml:lang="EN">The stop Moen bru is only served by the Gol - Hemsedal train bus.</Description>
@@ -28283,7 +27936,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 13 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 13 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Fornebu vest kl. 08:50 i retning Myrvoll stasjon er ca. 13 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -28312,7 +27964,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 4 of 8 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -28341,7 +27992,6 @@
 					</ValidityPeriod>
 					<UndefinedReason/>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Holdeplassen er stengt / Bus stop is closed</Summary>
 					<Description>Holdeplassen er stengt / Bus stop is closed</Description>
 					<Affects>
@@ -28368,7 +28018,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Brynseng T og Bergrådveien</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Brynseng T and Bergrådveien</Summary>
 					<Description xml:lang="NO">Avgangen fra Brynseng T kl. 07:24 er innstilt til Bergrådveien på grunn av en hendelse.</Description>
@@ -28440,7 +28089,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -28459,7 +28107,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -28478,7 +28125,6 @@
 					<UndefinedReason/>
 					<Priority>2</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget er dessverre innstilt. Dette skyldes at vi mangler togsett.</Summary>
 					<Summary xml:lang="EN">The train is unfortunately cancelled. This is because we are missing a set of coaches.</Summary>
 					<Description xml:lang="NO">Toget er dessverre innstilt. Dette skyldes at vi mangler togsett.</Description>
@@ -28508,7 +28154,6 @@
 					<UndefinedReason>13:28:37</UndefinedReason>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Description>Stoppet er flyttet til krysset Ramnflogveien og Slettvollveien pga veiarbeide i Hellåsveien.</Description>
 					<Affects>
 						<StopPoints>
@@ -28533,7 +28178,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Buss 540: Omkjøring</Summary>
 					<Summary xml:lang="EN">Bus 540: Diversion</Summary>
 					<Description xml:lang="NO">Fra kl. 14 20/12-2022 og inntil videre betjener ikke buss 540 holdeplassene Kongens gate, Childrens International School, Verket, Gamleveien og Verket skole. Bussen stopper i stedet ved Øvre Torg og Nesparken.</Description>
@@ -28633,7 +28277,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Trønderbanen kjøres normalt mandag - fredag. På lørdag ettermiddag og søndag formiddag er sporet stengt mellom Trondheim S og Stjørdal grunnet ombygging</Summary>
 					<Description xml:lang="NO">Trønderbanen er innstilt mellom Trondheim S og Stjørdal lørdager 14:00 - 21:00 og søndager 08:00 - 15:00. Benytt ATB linje 2/70/311 på innstilt strekning</Description>
 					<InfoLinks>
@@ -28667,7 +28310,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>VY175 - Geilo stasjon</Summary>
 					<Description xml:lang="NO">Busstoppet ligger ved Geilovegen nedenfor stasjonen.</Description>
 					<Description xml:lang="EN">The bus stop is located alongside Geilovegen, down from the train station.</Description>
@@ -28707,7 +28349,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Heggedal stasjon kl. 07:28 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -28806,7 +28447,6 @@
 					<UndefinedReason/>
 					<Priority>3</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="EN">The train has come to a standstill on Kråkstad. </Summary>
 					<Summary xml:lang="NO">Toget står på Kråkstad. </Summary>
 					<Description xml:lang="EN">The train has come to a standstill on Kråkstad. </Description>
@@ -28828,7 +28468,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Avkorta trasé pga. stengd veg</Summary>
 					<Description>Håkonshellaveien er stengd for gjennomkøyring pga. anleggsarbeid. Dette fører til at linja kun køyrer strekninga Ørnefjellet–Loddefjord terminal(Bergen busstasjon), og linja får ny start- og endehaldeplass ved Ørnefjellet. Vegen er venta å vere stengd til mai 2023. Følgjande haldeplassar blir ikkje brukt i perioden vegen er stengd. - Alvøen kai, Alvøen, Alvøen bru og Alvøen gard.</Description>
 					<Affects>
@@ -29003,7 +28642,6 @@
 						<EndTime>2024-12-01T00:00:00+01:00</EndTime>
 					</ValidityPeriod>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Kontinuerlig alle hverdager kl 06.30-08.30 og kl 14.30-17.00. Ellers ca hvert 15. minutt eller etter behov.</Summary>
 					<Description>Kontinuerlig alle hverdager kl 06.30-08.30 og kl 14.30-17.00. Ellers ca hvert 15. minutt eller etter behov.</Description>
 					<Affects>
@@ -29034,7 +28672,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Lysakerlokket kl. 07:29 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -29135,7 +28772,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Endring av haldeplass måndag-onsdag</Summary>
 					<Description>Haldeplassane &quot;Lindås senter&quot; og &quot;Lindås&quot; blir ikkje tatt i bruk måndag 9. januar til onsdag 11. januar. Dette på grunn av vegarbeid. Alternativ haldeplass til &quot;Lindås senter&quot; er Kolås kryss. Alternativ haldeplass til &quot;Lindås&quot; er Lindås skulestopp ved Lindåshallen. </Description>
 					<Affects>
@@ -29272,7 +28908,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>E39 Bømlafjordtunnelen opna att</Summary>
 					<Description>Bømlafjordtunnelen, mellom Føyno og Ulveraker, er opna att etter å ha vore stengt ein kort periode. </Description>
 					<Affects>
@@ -29817,7 +29452,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -29835,7 +29469,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Grorud T kl. 08:09 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -30040,7 +29673,6 @@
 					</ValidityPeriod>
 					<UndefinedReason/>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Holdeplassen er stengt / Bus stop is closed</Summary>
 					<Description>Holdeplassen er stengt / Bus stop is closed</Description>
 					<Affects>
@@ -30067,7 +29699,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 12 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 12 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Oslo bussterminal kl. 09:35 i retning Lillestrøm bussterminal er ca. 12 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -30095,7 +29726,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 15 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 15 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Oslo lufthavn kl. 08:40 i retning Nordkisa skole er ca. 15 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -30123,7 +29753,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 15 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 15 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Grorud T kl. 10:49 i retning Åsbråten er ca. 15 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -30151,7 +29780,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Endra trasé inn til CCB</Summary>
 					<Description>På grunn av heva sikkerheitsnivå får linja endra trasé inn til CCB inntil vidare. Følgande haldeplassar blir ikkje brukt inntil vidare pga. omkøyring: Statoil, CCB, Plan 3, CCB og Aker, CCB. Sjå skyss.no/avvik for kart og avgangstider. </Description>
 					<Affects>
@@ -30215,7 +29843,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -30234,7 +29861,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -30252,7 +29878,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Innstilt som følge av stengt Fv 862. </Summary>
 					<Affects>
 						<VehicleJourneys>
@@ -30279,7 +29904,6 @@
 						<EndTime>2023-08-18T08:34:00+02:00</EndTime>
 					</ValidityPeriod>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Større forsinkelser må påregnes til og fra Jeløy- vær ute i god tid.</Summary>
 					<Description>Større forsinkelser må påregnes til og fra Jeløy- vær ute i god tid.</Description>
 					<Affects>
@@ -30340,7 +29964,6 @@
 						<EndTime>2023-02-28T09:51:00+01:00</EndTime>
 					</ValidityPeriod>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Enkelte avganger kjøres kun etter bestilling - se oppslag på kai eller ostfold-kollektiv.no for fullstendig rutetabell.</Summary>
 					<Description>Enkelte avganger kjøres kun etter bestilling - se oppslag på kai eller ostfold-kollektiv.no for fullstendig rutetabell.</Description>
 					<Affects>
@@ -30368,7 +29991,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -30387,7 +30009,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -30406,7 +30027,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -30424,7 +30044,6 @@
 					<UndefinedReason>02:28:37</UndefinedReason>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Affects>
 						<StopPoints>
 							<AffectedStopPoint>
@@ -30454,7 +30073,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 15 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 15 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Galgeberg kl. 06:42 i retning Skøyen stasjon er ca. 15 minutter forsinket. Forsinkelsen skyldes en feil på transportmiddelet.. </Description>
@@ -30483,7 +30101,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -30502,7 +30119,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -30520,7 +30136,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen kjøres med buss</Summary>
 					<Summary xml:lang="EN">Bus replacement service</Summary>
 					<Description xml:lang="NO">Avgang fra Kjelsås og Majorstuen kl. 07:26, 08:13, 09:06, 09:53, 10:46, 11:33, 12:26, 13:13, 14:06, 14:53, 15:46, 16:33, 17:26 og 18:13 blir kjørt med buss. Vær oppmerksom på at flere holdeplasser betjenes fra andre plattformer eller ikke betjenes i det hele tatt.</Description>
@@ -30591,7 +30206,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Vestre Haugen og Grorud T</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Vestre Haugen and Grorud T</Summary>
 					<Description xml:lang="NO">Avgangen fra Åsbråten kl. 07:18 er innstilt mellom Vestre Haugen og Grorud T på grunn av en feil på transportmiddelet.</Description>
@@ -30645,7 +30259,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 4 of 8 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -30676,7 +30289,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 4 of 8 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -30707,7 +30319,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -30737,7 +30348,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplass Nedre Godvik flytta</Summary>
 					<Description>Haldeplass Nedre Godvik i retning Sotra er flytta på grunn av vegarbeid. Bruk alternativ haldeplass Kiplehaugen. </Description>
 					<Affects>
@@ -30823,7 +30433,6 @@
 					</ValidityPeriod>
 					<UndefinedReason/>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Innstilt / Cancelled</Summary>
 					<Description>Innstilt / Cancelled</Description>
 					<Affects>
@@ -30850,7 +30459,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -30868,7 +30476,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 15 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 15 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Asker stasjon kl. 06:57 i retning Heggedal stasjon er ca. 15 minutter forsinket. Forsinkelsen skyldes en hendelse.. </Description>
@@ -30895,7 +30502,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Isruter fra 15. desember</Summary>
 					<Advice xml:lang="NO">Se fjordbat.no for mer info</Advice>
 					<InfoLinks>
@@ -30929,7 +30535,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplassen Lyssand mellombels flytta</Summary>
 					<Description>På grunn av anleggsarbeid blir haldeplass Lyssand flytta om lag 40 meter. Dette gjeld i begge retningar. &lt;br&gt; &lt;br&gt; For kart, sjå skyss.no/avvik</Description>
 					<Affects>
@@ -30972,7 +30577,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -30991,7 +30595,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -31009,7 +30612,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Alle mellomavganger er innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Gjelder avgangene fra: Slemmestad brygge kl. 06:05, 06:40 &amp; 07:45. Fra Aker brygge: 15:45 &amp; 16:55</Description>
@@ -31045,7 +30647,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -31063,7 +30664,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Holdeplass KB-senteret er midlertidig flyttet</Summary>
 					<Summary xml:lang="EN">Busstop KB-senteret is temporarily moved</Summary>
 					<Description xml:lang="NO">Holdeplassen KB-senteret sørgående er flyttet 70-80 meter nordover.</Description>
@@ -31096,7 +30696,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -31114,7 +30713,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplass stengd 9. januar - 11. januar</Summary>
 					<Description>Haldeplass &quot;Lindås senter&quot; er ikkje i bruk i perioden måndag 9. januar - onsdag 11. januar. Dette på grunn av vegarbeid i Kolåsvegen. &lt;br&gt;&lt;br&gt; Alternativ haldeplass er Kolås kryss. </Description>
 					<Affects>
@@ -31144,7 +30742,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner mellom Lillehammer og Drammen. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 5 of 10 coaches between Lillehammer and Drammen. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 5 i stedet for 10 vogner mellom Lillehammer og Drammen. Derfor er det mindre plass enn vanlig. </Description>
@@ -31276,7 +30873,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -31294,7 +30890,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Gjelleråsen er midlertidig nedlagt</Summary>
 					<Summary xml:lang="EN">Gjelleråsen is temporarily not in use</Summary>
 					<Description xml:lang="NO">Holdeplass Gjelleråsen er midlertidig nedlagt i begge retninger frem til sommeren 2023.</Description>
@@ -31327,7 +30922,6 @@
 					<UndefinedReason/>
 					<Priority>3</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Oppdatering: Toget kjører igjen etter å ha stått på Oslo S.</Summary>
 					<Summary xml:lang="EN">Update: The train runs again after making a stop on Oslo S.</Summary>
 					<Description xml:lang="NO">Oppdatering: Toget kjører igjen etter å ha stått på Oslo S.</Description>
@@ -31414,7 +31008,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -31432,7 +31025,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Innstilt som følge av stengt Fv 862.</Summary>
 					<Affects>
 						<VehicleJourneys>
@@ -31482,7 +31074,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Grorud T kl. 07:36 er innstilt på grunn av en hendelse.</Description>
@@ -31641,7 +31232,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -31660,7 +31250,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -31678,7 +31267,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 10 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 10 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Myrvoll stasjon kl. 09:05 i retning Filipstadveien er ca. 10 minutter forsinket. Forsinkelsen skyldes mye trafikk og kø.. </Description>
@@ -31706,7 +31294,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Frognerseteren stasjon </Summary>
 					<Summary xml:lang="EN">Frognerseteren station</Summary>
 					<Description xml:lang="NO">Ved ankomst Frognerseteren kan forflytningshemmede bli med toget videre når det kjører inn for å vende. Plattform mot sentrum er bedre egnet for avstigning med rullestol.</Description>
@@ -31747,7 +31334,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Vi kjører med de bakerste vognene avstengt mellom Skien og Larvik. Vennligst bruk fremre togsett.</Summary>
 					<Summary xml:lang="EN">We are operating with the rear coaches closed off between Skien and Larvik. Please use the front coaches. </Summary>
 					<Description xml:lang="NO">Vi kjører med de bakerste vognene avstengt mellom Skien og Larvik. Vennligst bruk fremre togsett.</Description>
@@ -31769,7 +31355,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Tjuvholmen kl. 07:06 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -31889,7 +31474,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -31908,7 +31492,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -31927,7 +31510,6 @@
 					<UndefinedReason/>
 					<Priority>9</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Mysen: Heis spor 3 ute av drift.</Summary>
 					<Summary xml:lang="EN">Mysen: Lift out of order.</Summary>
 					<Description xml:lang="NO">Mysen: Heis spor 3 ute av drift.</Description>
@@ -31957,7 +31539,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 15 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 15 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Slemmestad kl. 05:43 i retning Bråset er ca. 15 minutter forsinket. Forsinkelsen skyldes en feil på transportmiddelet.. </Description>
@@ -31985,7 +31566,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Skullerud T og Ryen T</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Skullerud T and Ryen T</Summary>
 					<Description xml:lang="NO">Avgangen fra Skullerud T kl. 07:33 er innstilt til Ryen T på grunn av en feil på transportmiddelet.</Description>
@@ -32047,7 +31627,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>E16 Arnanipatunnelen er stengd inntil vidare</Summary>
 					<Description>E16 Arnanipatunnelen er stengd inntil vidare. Omkøyring via Garnes kan føre til litt forseinkingar. Haldeplassen Takvam (mot Arna) blir ikkje betjent medan vegen er stengd.</Description>
 					<Affects>
@@ -32322,7 +31901,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Kjelsås kl. 14:36 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -32436,7 +32014,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -32455,7 +32032,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -32472,7 +32048,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Isruter fra torsdag 15. desember</Summary>
 					<Advice xml:lang="NO">https://www.fjordbat.no for mer info</Advice>
 					<InfoLinks>
@@ -32506,7 +32081,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Simensbråten kl. 07:16 er innstilt på grunn av en feil på transportmiddelet.</Description>
@@ -32611,7 +32185,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -32629,7 +32202,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 14 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 14 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Skøyen stasjon kl. 06:45 i retning Galgeberg er ca. 14 minutter forsinket. Forsinkelsen skyldes en feil på transportmiddelet.. </Description>
@@ -32658,7 +32230,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -32677,7 +32248,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -32695,7 +32265,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Endehpl. endres til Borkenes (rådhuset) fom. 9.1. grunnet anleggsarbeid.</Summary>
 					<Affects>
 						<VehicleJourneys>
@@ -32724,7 +32293,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Jondal-Tørvikbygd: Innstilt inntil vidare pga. teknisk problem</Summary>
 					<Description>Ferjesambandet er innstilt inntil vidare på grunn av teknisk problem. &lt;br&gt;&lt;br&gt;Informasjon om SMS-varsling for ferje finn du &lt;a href=&quot; https://www.skyss.no/reise/rutetider/rutetabellar-for-ferje/sms-varsling-for-ferje/&quot; target=&quot;_blank&quot;&gt;her&lt;/a&gt;.</Description>
 					<Affects>
@@ -32754,7 +32322,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -32772,7 +32339,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Forsinket ca. 25 minutter</Summary>
 					<Summary xml:lang="EN">Delayed about 25 minutes</Summary>
 					<Description xml:lang="NO">Avgangen fra Løkenvangen kl. 08:17 i retning Dal skole er ca. 25 minutter forsinket. Forsinkelsen skyldes mye snø, glatt føre og vanskelige kjøreforhold.. </Description>
@@ -32800,7 +32366,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Omkjøring</Summary>
 					<Summary xml:lang="EN">Diversion</Summary>
 					<Description xml:lang="NO">Linje 12 har en omkjøring og stopper ikke mellom Elinsenberg,Vigelandsparken og Frogner stadion inngående. Dette skyldes en hendelse.</Description>
@@ -32831,7 +32396,6 @@
 					<UndefinedReason>02:29:01</UndefinedReason>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Description>Stoppet er flyttet til krysset Ramnflogveien og Slettvollveien pga veiarbeide i Hellåsveien.</Description>
 					<Affects>
 						<StopPoints>
@@ -32856,7 +32420,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Haldeplass Nedre Godvik flytta</Summary>
 					<Description>Frå 3. november blir haldeplass Nedre Godvik i retning Sotra flytta på grunn av vegarbeid. Bruk alternativ haldeplass Kiplehaugen. </Description>
 					<Affects>
@@ -32943,7 +32506,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Grorud T og Stjerneblokkveien</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Grorud T and Stjerneblokkveien</Summary>
 					<Description xml:lang="NO">Avgangen fra Grorud T kl. 08:49 er innstilt til Stjerneblokkveien på grunn av en feil på transportmiddelet.</Description>
@@ -32996,7 +32558,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt</Summary>
 					<Summary xml:lang="EN">Departure cancelled</Summary>
 					<Description xml:lang="NO">Avgangen fra Barlindbekken kl. 06:34 er innstilt på grunn av en hendelse.</Description>
@@ -33050,7 +32611,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -33068,7 +32628,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Forseinking pga. stengd veg</Summary>
 					<Description>Bjorøytunnelen stengd pga. bilstans. Forseinkingar må påreknast. </Description>
 					<Affects>
@@ -33216,7 +32775,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Summary xml:lang="EN">The train is running with 4 of 8 coaches. It will therefore be more crowded than usual.</Summary>
 					<Description xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Description>
@@ -33247,7 +32805,6 @@
 					<UndefinedReason/>
 					<Priority>5</Priority>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Vennligst ta neste tog.</Summary>
 					<Summary xml:lang="EN">Please take the next train.</Summary>
 					<Description xml:lang="NO">Vennligst ta neste tog.</Description>
@@ -33331,7 +32888,6 @@
 					<UndefinedReason/>
 					<Priority>7</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="EN">The train is running with 4 of 8 coaches. It will therefore be more crowded than usual.</Summary>
 					<Summary xml:lang="NO">Toget kjører med 4 i stedet for 8 vogner. Derfor er det mindre plass enn vanlig. </Summary>
 					<Description xml:lang="EN">The train is running with 4 of 8 coaches. It will therefore be more crowded than usual.</Description>
@@ -33359,7 +32915,6 @@
 						<EndTime>2024-12-01T08:32:00+01:00</EndTime>
 					</ValidityPeriod>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary>Ruteinfo: se entur.no eller fredrikstad.kommune.no.</Summary>
 					<Description>Ruteinfo: se entur.no eller fredrikstad.kommune.no.</Description>
 					<Affects>
@@ -33394,7 +32949,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary>Holdeplass betjenes ikke. Se mer informasjon om linje 40 og 37 på fylkestrafikk.no</Summary>
 					<Affects>
 						<StopPoints>
@@ -33435,7 +32989,6 @@
 					<UndefinedReason/>
 					<Priority>10</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Affects/>
 				</PtSituationElement>
 				<PtSituationElement>
@@ -33453,7 +33006,6 @@
 					<UndefinedReason/>
 					<Severity>normal</Severity>
 					<ReportType>incident</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Avgangen innstilt mellom Industriveien og Tokerudbekken</Summary>
 					<Summary xml:lang="EN">Departure cancelled between Industriveien and Tokerudbekken</Summary>
 					<Description xml:lang="NO">Avgangen fra Nittedal stasjon kl. 09:44 er innstilt mellom Industriveien og Tokerudbekken på grunn av en feil på transportmiddelet.</Description>
@@ -33636,7 +33188,6 @@
 					<UndefinedReason/>
 					<Priority>18</Priority>
 					<ReportType>general</ReportType>
-					<Keywords/>
 					<Summary xml:lang="NO">Bygget er stengt på kveldstid</Summary>
 					<Affects>
 						<StopPlaces>
