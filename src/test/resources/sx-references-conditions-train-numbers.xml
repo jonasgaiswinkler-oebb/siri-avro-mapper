@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Siri version="2.1" xmlns="http://www.siri.org.uk/siri">
+	<ServiceDelivery>
+		<ResponseTimestamp>2026-12-23T10:00:00+01:00</ResponseTimestamp>
+		<ProducerRef>TST</ProducerRef>
+		<SituationExchangeDelivery version="2.1">
+			<ResponseTimestamp>2026-12-23T10:00:00+01:00</ResponseTimestamp>
+			<Situations>
+				<PtSituationElement>
+					<CreationTime>2026-12-22T08:00:00+01:00</CreationTime>
+					<CountryRef>at</CountryRef>
+					<ParticipantRef>TST</ParticipantRef>
+					<SituationNumber>TST:SituationNumber:2</SituationNumber>
+					<Version>3</Version>
+					<References>
+						<RelatedToRef>
+							<CreationTime>2026-12-22T07:00:00+01:00</CreationTime>
+							<CountryRef>at</CountryRef>
+							<ParticipantRef>TST</ParticipantRef>
+							<SituationNumber>TST:SituationNumber:1</SituationNumber>
+							<RelatedAs>effect</RelatedAs>
+						</RelatedToRef>
+					</References>
+					<Source>
+						<SourceType>feed</SourceType>
+						<Name xml:lang="de">TST</Name>
+					</Source>
+					<VersionedAtTime>2026-12-22T09:00:00+01:00</VersionedAtTime>
+					<Progress>published</Progress>
+					<ValidityPeriod>
+						<StartTime>2026-12-22T08:00:00+01:00</StartTime>
+					</ValidityPeriod>
+					<AlertCause>unknown</AlertCause>
+					<ReportType>general</ReportType>
+					<Planned>false</Planned>
+					<Summary xml:lang="de">Schienenersatzverkehr</Summary>
+					<Affects>
+						<StopPoints>
+							<AffectedStopPoint>
+								<StopPointRef>TST:Quay:A</StopPointRef>
+								<StopPointName xml:lang="de">A</StopPointName>
+								<StopCondition>origin</StopCondition>
+							</AffectedStopPoint>
+						</StopPoints>
+						<VehicleJourneys>
+							<AffectedVehicleJourney>
+								<FramedVehicleJourneyRef>
+									<DataFrameRef>2026-12-22</DataFrameRef>
+									<DatedVehicleJourneyRef>TST:ServiceJourney:1</DatedVehicleJourneyRef>
+								</FramedVehicleJourneyRef>
+								<LineRef>TST:Line:1</LineRef>
+								<TrainNumbers>
+									<TrainNumberRef>TST:TrainNumber:100</TrainNumberRef>
+									<TrainNumberRef>TST:TrainNumber:101</TrainNumberRef>
+								</TrainNumbers>
+							</AffectedVehicleJourney>
+						</VehicleJourneys>
+					</Affects>
+					<Consequences>
+						<Consequence>
+							<Condition>replacementRide</Condition>
+						</Consequence>
+						<Consequence>
+							<Condition>disruption</Condition>
+							<Advice>
+								<AdviceType>useReplacementBus</AdviceType>
+							</Advice>
+						</Consequence>
+					</Consequences>
+				</PtSituationElement>
+			</Situations>
+		</SituationExchangeDelivery>
+	</ServiceDelivery>
+</Siri>

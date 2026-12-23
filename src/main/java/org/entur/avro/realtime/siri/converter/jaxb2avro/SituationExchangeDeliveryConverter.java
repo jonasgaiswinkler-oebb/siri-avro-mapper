@@ -20,15 +20,18 @@ import org.entur.avro.realtime.siri.model.ConsequenceRecord;
 import org.entur.avro.realtime.siri.model.IndirectSectionRefRecord;
 import org.entur.avro.realtime.siri.model.InfoLinkRecord;
 import org.entur.avro.realtime.siri.model.PtSituationElementRecord;
+import org.entur.avro.realtime.siri.model.RelatedSituationRecord;
 import org.entur.avro.realtime.siri.model.SituationExchangeDeliveryRecord;
 import org.entur.avro.realtime.siri.model.SourceRecord;
 import org.entur.avro.realtime.siri.model.SourceTypeEnum;
 import org.entur.avro.realtime.siri.model.StopPlaceComponentTypeEnum;
 import org.entur.avro.realtime.siri.model.StopPointsRecord;
+import org.entur.avro.realtime.siri.model.TranslatedStringRecord;
 import org.entur.avro.realtime.siri.model.ValidityPeriodRecord;
 import uk.org.acbs.siri21.AccessibilityAssessmentStructure;
 import uk.org.acbs.siri21.AccessibilityLimitationStructure;
 import uk.org.acbs.siri21.AccessibilityStructure;
+import uk.org.ifopt.siri21.CountryRefStructure;
 import uk.org.ifopt.siri21.StopPlaceComponentTypeEnumeration;
 import uk.org.siri.siri21.AccessibilityFeatureEnumeration;
 import uk.org.siri.siri21.AffectedLineStructure;
@@ -42,10 +45,13 @@ import uk.org.siri.siri21.AffectedVehicleJourneyStructure;
 import uk.org.siri.siri21.AffectsScopeStructure;
 import uk.org.siri.siri21.HalfOpenTimestampOutputRangeStructure;
 import uk.org.siri.siri21.InfoLinkStructure;
+import uk.org.siri.siri21.NaturalLanguageStringStructure;
 import uk.org.siri.siri21.PtAdviceStructure;
 import uk.org.siri.siri21.PtConsequenceStructure;
 import uk.org.siri.siri21.PtConsequencesStructure;
 import uk.org.siri.siri21.PtSituationElement;
+import uk.org.siri.siri21.ReferencesStructure;
+import uk.org.siri.siri21.RelatedSituationStructure;
 import uk.org.siri.siri21.SituationExchangeDeliveryStructure;
 import uk.org.siri.siri21.SituationSourceStructure;
 
@@ -94,13 +100,16 @@ public class SituationExchangeDeliveryConverter extends Jaxb2AvroEnumConverter {
         }
         return PtSituationElementRecord.newBuilder()
                 .setCreationTime(convert(element.getCreationTime()))
+                .setCountryRef(convert(element.getCountryRef()))
                 .setParticipantRef(getValue(element.getParticipantRef()))
                 .setSituationNumber(getValue(element.getSituationNumber()))
                 .setVersion(convert(element.getVersion()))
+                .setReferences(convert(element.getReferences()))
                 .setSource(convert(element.getSource()))
                 .setVersionedAtTime(convert(element.getVersionedAtTime()))
                 .setProgress(convert(element.getProgress()))
                 .setValidityPeriods(convertValidityPeriods(element.getValidityPeriods()))
+                .setAlertCause(convert(element.getAlertCause()))
                 .setUndefinedReason(element.getUndefinedReason())
                 .setSeverity(convert(element.getSeverity()))
                 .setPriority(convert(element.getPriority()))
@@ -123,15 +132,45 @@ public class SituationExchangeDeliveryConverter extends Jaxb2AvroEnumConverter {
         }
         List<ConsequenceRecord> records = new ArrayList<>();
         for (PtConsequenceStructure consequence : consequences.getConsequences()) {
-            if (consequence.getAdvice() != null) {
+            if (consequence.getAdvice() != null || !isNullOrEmpty(consequence.getConditions())) {
                 records.add(ConsequenceRecord
                         .newBuilder()
                         .setAdvice(convert(consequence.getAdvice()))
+                        .setConditions(convertConditions(consequence.getConditions()))
                         .build()
                 );
             }
         }
         return records;
+    }
+
+    private static List<RelatedSituationRecord> convert(ReferencesStructure references) {
+        if (references == null) {
+            return Collections.emptyList();
+        }
+        List<RelatedSituationRecord> records = new ArrayList<>();
+        for (RelatedSituationStructure relatedTo : references.getRelatedToReves()) {
+            records.add(
+                    RelatedSituationRecord.newBuilder()
+                            .setCreationTime(convert(relatedTo.getCreationTime()))
+                            .setCountryRef(convert(relatedTo.getCountryRef()))
+                            .setParticipantRef(getValue(relatedTo.getParticipantRef()))
+                            .setSituationNumber(getValue(relatedTo.getSituationNumber()))
+                            .setUpdateCountryRef(convert(relatedTo.getUpdateCountryRef()))
+                            .setUpdateParticipantRef(getValue(relatedTo.getUpdateParticipantRef()))
+                            .setExternalReference(relatedTo.getExternalReference())
+                            .setRelatedAs(convert(relatedTo.getRelatedAs()))
+                            .build()
+            );
+        }
+        return records;
+    }
+
+    private static String convert(CountryRefStructure countryRef) {
+        if (countryRef == null || countryRef.getValue() == null) {
+            return null;
+        }
+        return countryRef.getValue().value();
     }
 
     private static AdviceRecord convert(PtAdviceStructure advice) {
@@ -168,6 +207,8 @@ public class SituationExchangeDeliveryConverter extends Jaxb2AvroEnumConverter {
                             .setDatedVehicleJourneyRefs(getValues(affectedVehicleJourney.getDatedVehicleJourneyReves()))
                             .setOperator(convert(affectedVehicleJourney.getOperator()))
                             .setLineRef(getValue(affectedVehicleJourney.getLineRef()))
+                            .setTrainNumbers(affectedVehicleJourney.getTrainNumbers() != null ?
+                                    getValues(affectedVehicleJourney.getTrainNumbers().getTrainNumberReves()) : Collections.emptyList())
                             .setRoutes(convertRoutes(affectedVehicleJourney.getRoutes()))
                             .setOriginAimedDepartureTime(convert(affectedVehicleJourney.getOriginAimedDepartureTime()))
                             .build()
@@ -513,6 +554,16 @@ public class SituationExchangeDeliveryConverter extends Jaxb2AvroEnumConverter {
                 .build();
     }
 
+    private static TranslatedStringRecord convert(NaturalLanguageStringStructure name) {
+        if (name == null) {
+            return null;
+        }
+        return TranslatedStringRecord.newBuilder()
+                .setValue(name.getValue())
+                .setLanguage(name.getLang())
+                .build();
+    }
+
     private static SourceRecord convert(SituationSourceStructure source) {
         if (source == null) {
             return null;
@@ -521,6 +572,7 @@ public class SituationExchangeDeliveryConverter extends Jaxb2AvroEnumConverter {
                 .setSourceType(
                         SourceTypeEnum.valueOf(source.getSourceType().name()).name()
                 )
+                .setName(convert(source.getName()))
                 .build();
     }
 

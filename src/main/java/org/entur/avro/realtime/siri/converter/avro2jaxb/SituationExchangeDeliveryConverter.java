@@ -18,13 +18,17 @@ import org.entur.avro.realtime.siri.model.ConsequenceRecord;
 import org.entur.avro.realtime.siri.model.IndirectSectionRefRecord;
 import org.entur.avro.realtime.siri.model.InfoLinkRecord;
 import org.entur.avro.realtime.siri.model.PtSituationElementRecord;
+import org.entur.avro.realtime.siri.model.RelatedSituationRecord;
 import org.entur.avro.realtime.siri.model.SituationExchangeDeliveryRecord;
 import org.entur.avro.realtime.siri.model.SourceRecord;
 import org.entur.avro.realtime.siri.model.StopPointsRecord;
+import org.entur.avro.realtime.siri.model.TranslatedStringRecord;
 import org.entur.avro.realtime.siri.model.ValidityPeriodRecord;
 import uk.org.acbs.siri21.AccessibilityAssessmentStructure;
 import uk.org.acbs.siri21.AccessibilityLimitationStructure;
 import uk.org.acbs.siri21.AccessibilityStructure;
+import uk.org.ifopt.siri21.CountryRefStructure;
+import uk.org.ifopt.siri21.IanaCountryTldEnumeration;
 import uk.org.ifopt.siri21.StopPlaceComponentRefStructure;
 import uk.org.ifopt.siri21.StopPlaceComponentTypeEnumeration;
 import uk.org.ifopt.siri21.StopPlaceRef;
@@ -51,6 +55,8 @@ import uk.org.siri.siri21.PtConsequenceStructure;
 import uk.org.siri.siri21.PtConsequencesStructure;
 import uk.org.siri.siri21.PtSituationElement;
 import uk.org.siri.siri21.QuayRefStructure;
+import uk.org.siri.siri21.ReferencesStructure;
+import uk.org.siri.siri21.RelatedSituationStructure;
 import uk.org.siri.siri21.ReportTypeEnumeration;
 import uk.org.siri.siri21.RequestorRef;
 import uk.org.siri.siri21.RouteRefStructure;
@@ -58,6 +64,7 @@ import uk.org.siri.siri21.SituationExchangeDeliveryStructure;
 import uk.org.siri.siri21.SituationNumber;
 import uk.org.siri.siri21.SituationSourceStructure;
 import uk.org.siri.siri21.StopPointRefStructure;
+import uk.org.siri.siri21.TrainNumberRefStructure;
 import uk.org.siri.siri21.VehicleJourneyRef;
 
 import java.math.BigInteger;
@@ -127,6 +134,9 @@ public class SituationExchangeDeliveryConverter extends Avro2JaxbEnumConverter {
         if (situation.getCreationTime() != null) {
             element.setCreationTime(convertDate(situation.getCreationTime()));
         }
+        if (situation.getCountryRef() != null) {
+            element.setCountryRef(convertCountryRef(situation.getCountryRef()));
+        }
         if (situation.getParticipantRef() != null) {
             element.setParticipantRef(setValue(RequestorRef.class, situation.getParticipantRef()));
         }
@@ -135,6 +145,9 @@ public class SituationExchangeDeliveryConverter extends Avro2JaxbEnumConverter {
         }
         if (situation.getVersion() != null) {
             element.setVersion(convertVersion(situation.getVersion()));
+        }
+        if (!isNullOrEmpty(situation.getReferences())) {
+            element.setReferences(convertReferences(situation.getReferences()));
         }
         if (situation.getSource() != null) {
             element.setSource(convert(situation.getSource()));
@@ -149,6 +162,9 @@ public class SituationExchangeDeliveryConverter extends Avro2JaxbEnumConverter {
             element.getValidityPeriods().addAll(
                     convertValidityPeriods(situation.getValidityPeriods())
             );
+        }
+        if (situation.getAlertCause() != null) {
+            element.setAlertCause(convertAlertCause(situation.getAlertCause()));
         }
         if (situation.getUndefinedReason() != null) {
             // (TODO: Hard-coded as defined in Nordic SIRI profile - should probably be more generic...
@@ -209,8 +225,54 @@ public class SituationExchangeDeliveryConverter extends Avro2JaxbEnumConverter {
             return null;
         }
         PtConsequenceStructure consequenceStructure = new PtConsequenceStructure();
+        if (!isNullOrEmpty(consequence.getConditions())) {
+            consequenceStructure.getConditions().addAll(convertConditions(consequence.getConditions()));
+        }
         consequenceStructure.setAdvice(convert(consequence.getAdvice()));
         return consequenceStructure;
+    }
+
+    private static ReferencesStructure convertReferences(List<RelatedSituationRecord> references) {
+        ReferencesStructure result = new ReferencesStructure();
+        for (RelatedSituationRecord reference : references) {
+            result.getRelatedToReves().add(convert(reference));
+        }
+        return result;
+    }
+
+    private static RelatedSituationStructure convert(RelatedSituationRecord reference) {
+        RelatedSituationStructure result = new RelatedSituationStructure();
+        if (reference.getCreationTime() != null) {
+            result.setCreationTime(convertDate(reference.getCreationTime()));
+        }
+        if (reference.getCountryRef() != null) {
+            result.setCountryRef(convertCountryRef(reference.getCountryRef()));
+        }
+        if (reference.getParticipantRef() != null) {
+            result.setParticipantRef(setValue(RequestorRef.class, reference.getParticipantRef()));
+        }
+        if (reference.getSituationNumber() != null) {
+            result.setSituationNumber(setValue(SituationNumber.class, reference.getSituationNumber()));
+        }
+        if (reference.getUpdateCountryRef() != null) {
+            result.setUpdateCountryRef(convertCountryRef(reference.getUpdateCountryRef()));
+        }
+        if (reference.getUpdateParticipantRef() != null) {
+            result.setUpdateParticipantRef(setValue(RequestorRef.class, reference.getUpdateParticipantRef()));
+        }
+        if (reference.getExternalReference() != null) {
+            result.setExternalReference(reference.getExternalReference().toString());
+        }
+        if (reference.getRelatedAs() != null) {
+            result.setRelatedAs(convertRelatedAs(reference.getRelatedAs()));
+        }
+        return result;
+    }
+
+    private static CountryRefStructure convertCountryRef(CharSequence countryRef) {
+        CountryRefStructure result = new CountryRefStructure();
+        result.setValue(IanaCountryTldEnumeration.fromValue(countryRef.toString()));
+        return result;
     }
 
     private static PtAdviceStructure convert(AdviceRecord advice) {
@@ -476,6 +538,14 @@ public class SituationExchangeDeliveryConverter extends Avro2JaxbEnumConverter {
             result.setLineRef(setValue(LineRef.class, vehicleJourney.getLineRef()));
         }
 
+        if (!isNullOrEmpty(vehicleJourney.getTrainNumbers())) {
+            AffectedVehicleJourneyStructure.TrainNumbers trainNumbers = new AffectedVehicleJourneyStructure.TrainNumbers();
+            trainNumbers.getTrainNumberReves().addAll(
+                    setValues(TrainNumberRefStructure.class, vehicleJourney.getTrainNumbers())
+            );
+            result.setTrainNumbers(trainNumbers);
+        }
+
         if (!isNullOrEmpty(vehicleJourney.getRoutes())) {
             result.getRoutes().addAll(
                     convertRoutes(vehicleJourney.getRoutes())
@@ -651,6 +721,17 @@ public class SituationExchangeDeliveryConverter extends Avro2JaxbEnumConverter {
         return result;
     }
 
+    private static NaturalLanguageStringStructure convert(TranslatedStringRecord name) {
+        NaturalLanguageStringStructure result = new NaturalLanguageStringStructure();
+        if (name.getValue() != null) {
+            result.setValue(name.getValue().toString());
+        }
+        if (name.getLanguage() != null) {
+            result.setLang(name.getLanguage().toString());
+        }
+        return result;
+    }
+
     private static SituationSourceStructure convert(SourceRecord source) {
         if (source == null) {
             return null;
@@ -658,6 +739,9 @@ public class SituationExchangeDeliveryConverter extends Avro2JaxbEnumConverter {
         SituationSourceStructure result = new SituationSourceStructure();
         if (source.getSourceType() != null) {
             result.setSourceType(convertSourceType(source.getSourceType().toString()));
+        }
+        if (source.getName() != null) {
+            result.setName(convert(source.getName()));
         }
         return result;
     }
